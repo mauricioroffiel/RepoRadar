@@ -1,0 +1,12 @@
+{
+  "problem": "Turning long videos (podcasts, interviews, streams) into short clips usually needs paid tools like OpusClip. AutoClip does it locally and free, for content creators.",
+  "stack": {
+    "frontend": "Tauri desktop app with a Vite-built web UI",
+    "backend": "Python with FastAPI, using FFmpeg for cutting and rendering",
+    "database": "SQLite",
+    "ai": "Whisper or SenseVoice for speech-to-text; Ollama, LM Studio or your own API key for the language model; local ONNX models for 3D-depth templates; also works as an MCP server for AI agents",
+    "deploy": "Desktop app download, plus Docker and docker-compose"
+  },
+  "whatsNew": "Cutting and rendering run on your own computer and can work fully offline. Its AI Style Cloner turns a viral reference clip into a reusable template pack, and it can import live-stream replays.",
+  "technologies": ["Python", "FastAPI", "Tauri", "FFmpeg", "Whisper", "SQLite", "MCP", "Docker"]
+}

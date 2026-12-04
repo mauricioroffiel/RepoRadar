@@ -1,0 +1,12 @@
+{
+  "problem": "Bug hunting and red-team work needs a lot of specialist knowledge. This bundle teaches Claude Code security techniques for authorized testing, for bug-bounty hunters and pentesters.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python helper engine, including Burp MCP and HackerOne MCP configuration",
+    "database": "—",
+    "ai": "Claude Code skills (85) and slash commands (16)",
+    "deploy": "Claude Code plugin from a marketplace, or copy-install from a git clone"
+  },
+  "whatsNew": "The skills load automatically from plain-English descriptions, so you never call them by name. They are built from 681 disclosed vulnerability reports and cover web, enterprise identity and cloud attack chains plus report-writing and evidence-cleanup steps.",
+  "technologies": ["Claude Code skills", "Python", "Burp Suite MCP", "HackerOne API", "Slash commands", "Vulnerability patterns"]
+}

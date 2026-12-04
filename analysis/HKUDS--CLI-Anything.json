@@ -1,0 +1,12 @@
+{
+  "problem": "Most desktop and web software is built for people clicking a screen, so AI agents struggle to use it. CLI-Anything gives agents a command-line interface for each program, for developers who build or use agents.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python command-line tools (one 'agent harness' per app such as Blender, QGIS, Audacity, Calibre)",
+    "database": "—",
+    "ai": "Works with agent tools such as Claude Code, Cursor, Pi, OpenClaw and nanobot; some CLIs wrap MCP servers",
+    "deploy": "pip packages (e.g. cli-anything-hub), plus Claude and Cursor plugin marketplaces"
+  },
+  "whatsNew": "Instead of making agents control a GUI, it builds a text command-line wrapper around each existing program. It also has a community hub (CLI-Hub) where people share these CLIs.",
+  "technologies": ["Python", "CLI", "MCP", "Claude Code plugin", "Cursor plugin", "pip", "CLI-Hub"]
+}

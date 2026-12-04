@@ -1,0 +1,12 @@
+{
+  "problem": "AI coding agents often build UIs that look generic or inconsistent. This repo gives ready-made DESIGN.md files describing the look of well-known brands, so designers and developers can have agents copy a matching style.",
+  "stack": {
+    "frontend": "—",
+    "backend": "—",
+    "database": "—",
+    "ai": "Meant for any AI coding agent or Google Stitch that reads markdown",
+    "deploy": "Plain markdown files you copy into your project root"
+  },
+  "whatsNew": "It treats a design system as a simple markdown file that language models read directly, so no Figma export, JSON schema or special tooling is needed. It is the design counterpart to AGENTS.md.",
+  "technologies": ["DESIGN.md", "Markdown", "Design tokens", "Design systems", "AI coding agents", "Google Stitch"]
+}

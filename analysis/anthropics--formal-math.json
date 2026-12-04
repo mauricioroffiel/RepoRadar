@@ -1,0 +1,12 @@
+{
+  "problem": "It publishes machine-checked proofs of research-level math and computer science results, for researchers who want results verified by a computer instead of trusted on faith.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Lean 4 proofs built with Lake, using the Mathlib library; each subfolder is its own project",
+    "database": "—",
+    "ai": "—",
+    "deploy": "Source repository; each project is built from inside its folder and submitted to the Palomar registry"
+  },
+  "whatsNew": "Each project states a big theorem in Lean (Challenge.lean) and gives the proof separately (Solution.lean), and a comparator checks that they match. Statements include zeta-function zeros, 3SUM/APSP speedups and a claimed refutation of the Exponential Time Hypothesis.",
+  "technologies": ["Lean 4", "Lake", "Mathlib", "Formal verification", "Palomar", "GitHub Actions"]
+}

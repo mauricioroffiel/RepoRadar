@@ -1,0 +1,12 @@
+{
+  "problem": "Coding agents tend to jump straight into writing code without a plan. Superpowers gives them a full development method (spec, plan, tests, review) for developers using coding agents.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Shell scripts and JavaScript/TypeScript plugin code (an npm package with OpenCode and Pi extensions)",
+    "database": "—",
+    "ai": "Composable skills for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, OpenCode, Pi, Qwen Code, Hermes Agent and others",
+    "deploy": "Plugin installed per agent tool (e.g. the Claude plugin marketplace) or as an npm package"
+  },
+  "whatsNew": "The agent first asks what you really want and shows a spec in short chunks. It then writes a detailed plan and runs subagent-driven development with red/green TDD, which can run autonomously for hours.",
+  "technologies": ["Agent skills", "Subagents", "TDD", "Shell", "Node.js", "TypeScript", "Claude Code plugin"]
+}

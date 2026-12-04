@@ -1,0 +1,12 @@
+{
+  "problem": "It finds which social networks have an account under a given username, for investigators, security researchers and OSINT users.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python command-line tool (package sherlock_project) built with Poetry",
+    "database": "—",
+    "ai": "—",
+    "deploy": "pipx/pip/uv package, Docker image, and Linux or Homebrew packages"
+  },
+  "whatsNew": "It checks one or many usernames against 400+ sites in one command and saves results as text, CSV or Excel files. It also supports proxies and username variations using a {?} placeholder.",
+  "technologies": ["Python", "Poetry", "CLI", "Docker", "OSINT", "HTTP requests", "Proxy support"]
+}

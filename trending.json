@@ -1,12 +1,168 @@
 {
   "weekly": [
     {
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars": 1899,
+      "gained": 757,
+      "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "creator": {
+        "login": "eeeasley",
+        "avatar": "https://avatars.githubusercontent.com/u/254779305?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 45461,
+      "gained": 2043,
+      "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+      "creator": {
+        "login": "p-e-w",
+        "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 35230,
+      "gained": 10237,
+      "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
+      "creator": {
+        "login": "elementalsouls",
+        "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 22048,
+      "gained": 4778,
+      "avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
+      "creator": {
+        "login": "zhouxiaoka",
+        "avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 80637,
+      "gained": 4623,
+      "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
+      "creator": {
+        "login": "mvanhorn",
+        "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars": 133127,
+      "gained": 3096,
+      "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
+      "creator": {
+        "login": "necatiozmen",
+        "avatar": "https://avatars.githubusercontent.com/u/18739364?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 79137,
+      "gained": 4878,
+      "avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
+      "creator": {
+        "login": "cathrynlavery",
+        "avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "language": "Python",
+      "stars": 70943,
+      "gained": 4253,
+      "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+      "creator": {
+        "login": "yuh-yang",
+        "avatar": "https://avatars.githubusercontent.com/u/43330997?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 332780,
+      "gained": 6302,
+      "avatar": "https://avatars.githubusercontent.com/u/45416?v=4",
+      "creator": {
+        "login": "obra",
+        "avatar": "https://avatars.githubusercontent.com/u/45416?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 16441,
+      "gained": 2852,
+      "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
+      "creator": {
+        "login": "JLXIA",
+        "avatar": "https://avatars.githubusercontent.com/u/43076783?v=4",
+        "role": "topContributor"
+      }
+    }
+  ],
+  "monthly": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 35230,
+      "gained": 28887,
+      "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
+      "creator": {
+        "login": "elementalsouls",
+        "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
+        "role": "owner"
+      }
+    },
+    {
       "name": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 16308,
-      "gained": 1177,
+      "stars": 16495,
+      "gained": 6555,
       "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
       "creator": {
         "login": "backnotprop",
@@ -19,8 +175,8 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 15994,
-      "gained": 2668,
+      "stars": 16441,
+      "gained": 7398,
       "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
       "creator": {
         "login": "JLXIA",
@@ -29,182 +185,12 @@
       }
     },
     {
-      "name": "GoogleChrome/modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "stars": 12480,
-      "gained": 1420,
-      "avatar": "https://avatars.githubusercontent.com/u/1778935?v=4",
-      "creator": {
-        "login": "paulirish",
-        "avatar": "https://avatars.githubusercontent.com/u/39191?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "n8n-io/nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars": 6433,
-      "gained": 2709,
-      "avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
-      "creator": {
-        "login": "aalises",
-        "avatar": "https://avatars.githubusercontent.com/u/11021461?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars": 58001,
-      "gained": 1678,
-      "avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
-      "creator": {
-        "login": "lizhengfeng101",
-        "avatar": "https://avatars.githubusercontent.com/u/254839944?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars": 80016,
-      "gained": 4684,
-      "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-      "creator": {
-        "login": "mvanhorn",
-        "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars": 60323,
-      "gained": 922,
-      "avatar": "https://avatars.githubusercontent.com/u/11260967?v=4",
-      "creator": {
-        "login": "OrKoN",
-        "avatar": "https://avatars.githubusercontent.com/u/399150?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "stars": 9601,
-      "gained": 1076,
-      "avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
-      "creator": {
-        "login": "tradermonty",
-        "avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "stars": 22544,
-      "gained": 808,
-      "avatar": "https://avatars.githubusercontent.com/u/209775067?v=4",
-      "creator": {
-        "login": "ranst91",
-        "avatar": "https://avatars.githubusercontent.com/u/11162004?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "stars": 34640,
-      "gained": 1429,
-      "avatar": "https://avatars.githubusercontent.com/u/69631?v=4",
-      "creator": {
-        "login": "cixzhang",
-        "avatar": "https://avatars.githubusercontent.com/u/2781099?v=4",
-        "role": "topContributor"
-      }
-    }
-  ],
-  "monthly": [
-    {
-      "name": "Nutlope/hallmark",
-      "url": "https://github.com/Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "stars": 65946,
-      "gained": 19575,
-      "avatar": "https://avatars.githubusercontent.com/u/63742054?v=4",
-      "creator": {
-        "login": "Nutlope",
-        "avatar": "https://avatars.githubusercontent.com/u/63742054?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars": 81878,
-      "gained": 24957,
-      "avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
-      "creator": {
-        "login": "literally-dan",
-        "avatar": "https://avatars.githubusercontent.com/u/9935415?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "milind-soni/OpenMausBot",
-      "url": "https://github.com/milind-soni/OpenMausBot",
-      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-      "language": "TypeScript",
-      "stars": 30242,
-      "gained": 19211,
-      "avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
-      "creator": {
-        "login": "milind-soni",
-        "avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 88168,
-      "gained": 47623,
-      "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
-      "creator": {
-        "login": "juliusmarminge",
-        "avatar": "https://avatars.githubusercontent.com/u/51714798?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 203913,
-      "gained": 17562,
+      "stars": 204372,
+      "gained": 17590,
       "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "creator": {
         "login": "rlancemartin",
@@ -213,83 +199,97 @@
       }
     },
     {
-      "name": "thedotmack/claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+      "name": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars": 121525,
-      "gained": 11718,
-      "avatar": "https://avatars.githubusercontent.com/u/683968?v=4",
+      "stars": 30578,
+      "gained": 18938,
+      "avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
       "creator": {
-        "login": "thedotmack",
-        "avatar": "https://avatars.githubusercontent.com/u/683968?v=4",
+        "login": "milind-soni",
+        "avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
         "role": "owner"
       }
     },
     {
-      "name": "Jakeschincariol/instagram-agent-skill",
-      "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 11547,
-      "gained": 6818,
-      "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
+      "stars": 80637,
+      "gained": 14019,
+      "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
       "creator": {
-        "login": "Jakeschincariol",
-        "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
+        "login": "mvanhorn",
+        "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
         "role": "owner"
       }
     },
     {
-      "name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 16308,
-      "gained": 6417,
-      "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
-      "creator": {
-        "login": "backnotprop",
-        "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "Ebony-Vinyl/dsh-our-free-model",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "language": "JavaScript",
-      "stars": 93473,
-      "gained": 38831,
-      "avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
-      "creator": {
-        "login": "Ebony-Vinyl",
-        "avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.",
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "stars": 65366,
-      "gained": 11282,
+      "stars": 70943,
+      "gained": 12917,
       "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "creator": {
-        "login": "pancacake",
-        "avatar": "https://avatars.githubusercontent.com/u/150592536?v=4",
+        "login": "yuh-yang",
+        "avatar": "https://avatars.githubusercontent.com/u/43330997?v=4",
         "role": "topContributor"
+      }
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 89377,
+      "gained": 45414,
+      "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+      "creator": {
+        "login": "juliusmarminge",
+        "avatar": "https://avatars.githubusercontent.com/u/51714798?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "stars": 121040,
+      "gained": 25668,
+      "avatar": "https://avatars.githubusercontent.com/u/48293496?v=4",
+      "creator": {
+        "login": "sdushantha",
+        "avatar": "https://avatars.githubusercontent.com/u/27065646?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 45461,
+      "gained": 6410,
+      "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+      "creator": {
+        "login": "p-e-w",
+        "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+        "role": "owner"
       }
     }
   ],
-  "fetchedAt": "2026-12-03T14:58:41+00:00",
+  "fetchedAt": "2026-12-04T20:40:32+00:00",
   "previous": {
-    "fetchedAt": "2026-12-02T10:41:31+00:00",
+    "fetchedAt": "2026-12-03T14:58:41+00:00",
     "weekly": [
       "mvanhorn/last30days-skill",
-      "google-labs-code/stitch-skills",
       "n8n-io/nod",
+      "google-labs-code/stitch-skills",
       "alibaba/open-code-review",
       "meta/astryx",
       "GoogleChrome/modern-web-guidance-src",

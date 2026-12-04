@@ -1,0 +1,12 @@
+{
+  "problem": "AI-made diagrams often look generic (Mermaid-style). This skill lets coding agents draw polished diagrams in your own brand style, for developers and writers.",
+  "stack": {
+    "frontend": "Self-contained HTML and SVG files with no shadows",
+    "backend": "Python helper scripts for checking, linting, importing and exporting diagrams",
+    "database": "—",
+    "ai": "An agent skill for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder and Pi",
+    "deploy": "Installed with npx skills add, as agent plugins (Claude, Codex, Factory, Qoder) and as a GitHub Action"
+  },
+  "whatsNew": "It offers 54 diagram types and can learn your website's colors and fonts so every diagram matches. It also imports from draw.io, Mermaid, Excalidraw and PlantUML, and exports PNG or SVG.",
+  "technologies": ["HTML", "SVG", "Python", "Agent skills", "Claude Code plugin", "draw.io", "Mermaid", "GitHub Actions"]
+}

@@ -1,0 +1,12 @@
+{
+  "problem": "Changing how a language model behaves (e.g. removing refusals) normally needs costly training. Heretic does it without training, on a home GPU, for hobbyists and researchers. The repo is now archived.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python 3.10+ command-line tool on PyTorch with Hugging Face libraries (accelerate, peft, bitsandbytes, datasets)",
+    "database": "—",
+    "ai": "Works on most dense, multimodal, MoE and hybrid LLMs from Hugging Face; Optuna for parameter search; lm-eval for benchmarks",
+    "deploy": "pip package heretic-llm, run as the heretic command"
+  },
+  "whatsNew": "It edits the model directly using contrasting example prompts and scorers (abliteration) instead of training it. Config files choose the goal: remove censorship, reduce slop, reduce sycophancy, and so on.",
+  "technologies": ["Python", "PyTorch", "Hugging Face", "Abliteration", "Optuna", "bitsandbytes", "PEFT", "lm-eval"]
+}
