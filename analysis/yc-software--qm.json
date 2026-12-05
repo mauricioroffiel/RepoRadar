@@ -1,0 +1,12 @@
+{
+  "problem": "Most AI agents are built as personal assistants and are hard to share across a team. QM is an agent harness for teams that works in Slack and on the web, in the team's own cloud.",
+  "stack": {
+    "frontend": "Web app and Slack surface; an Electron desktop shell",
+    "backend": "TypeScript on Node.js with an API, identity, policy and scheduler core and a worker process",
+    "database": "Postgres (sessions, memory, queue), with a vector schema",
+    "ai": "Pi agent loop that runs models from many providers; the user brings their own models and keys",
+    "deploy": "Self-hosted in your own cloud: Docker, Helm, DigitalOcean, Render, E2B and Superserve; Agent 37 is a hosted option"
+  },
+  "whatsNew": "Each person and each room gets its own scoped memory, files, permissions, scheduled jobs and durable sandbox computer. Agents stay always on, running on schedules and webhooks, in the team's own cloud and not a vendor's.",
+  "technologies": ["TypeScript", "Node.js", "Postgres", "Pi agent loop", "Slack", "Docker", "Helm", "Electron"]
+}

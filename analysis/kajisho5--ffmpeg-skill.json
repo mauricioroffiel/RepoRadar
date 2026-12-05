@@ -1,0 +1,12 @@
+{
+  "problem": "Coding agents like Claude Code, Cursor and Codex cannot edit video on their own. This gives them a local video editor built from FFmpeg tools, for people who want to edit footage by asking an agent.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python scripts (standard library) that wrap ffmpeg/ffprobe, plus a Node.js installer and an MCP server in Python",
+    "database": "—",
+    "ai": "Works with agents such as Claude Code, Cursor, Codex and Gemini CLI through SKILL.md and MCP; Whisper and Google Veo are mentioned in connection with captions and demo footage",
+    "deploy": "npm package run with npx (ffmpeg-skill), installed as an agent skill/plugin; runs locally"
+  },
+  "whatsNew": "It gives the agent 41 typed tools described by a machine-readable contract, and the MCP server is derived from that contract. The agent follows a fixed probe, edit, check, verify workflow, so it can confirm its own output without any cloud or API keys.",
+  "technologies": ["FFmpeg", "Python", "MCP", "Agent Skills", "Node.js", "npm", "Claude Code", "Whisper"]
+}

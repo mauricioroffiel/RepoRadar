@@ -1,0 +1,12 @@
+{
+  "problem": "Developers who run several AI coding agents at once need a way to manage them in parallel. Orca is an IDE that runs and reviews agents and bots on the user's own subscriptions, on desktop, mobile and remote machines.",
+  "stack": {
+    "frontend": "Electron desktop app in TypeScript with React; a separate mobile app for iOS and Android",
+    "backend": "TypeScript/Node.js, with an Orca CLI and a remote runtime server",
+    "database": "—",
+    "ai": "Runs the user's own agents such as Claude Code, Codex and Grok; bots can be triggered from Slack, Linear and GitHub",
+    "deploy": "Desktop app (Homebrew casks, electron-builder), iOS App Store, Google Play and Android APK, plus a CLI"
+  },
+  "whatsNew": "It uses bring-your-own-agent bots that can split a big task and start worker agents in separate git worktrees. A bot's memory is stored as plain Markdown files, and the same work can be reached from a desktop, a phone or a remote host.",
+  "technologies": ["TypeScript", "Electron", "React", "pnpm", "Git worktrees", "Claude Code", "Codex", "Orca CLI"]
+}
