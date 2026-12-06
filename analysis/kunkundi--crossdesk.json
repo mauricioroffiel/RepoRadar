@@ -1,0 +1,12 @@
+{
+  "problem": "It lets people see and control their computers remotely from another computer, a web browser, a phone or a terminal. It is for users who want a lightweight, self-hostable remote desktop tool.",
+  "stack": {
+    "frontend": "Slint-based desktop GUI, a Web Client in the browser, and native Android, iOS and HarmonyOS apps",
+    "backend": "C++ built with xmake, using WebRTC/RTC and RTP streaming (built on MiniRTC and libdatachannel)",
+    "database": "—",
+    "ai": "A local MCP service lets AI agents observe and operate remote computers",
+    "deploy": "Downloadable desktop packages, Docker build image, CLI terminal client, and self-hosting with TURN relay"
+  },
+  "whatsNew": "It adds an MCP service so an AI agent can watch and control remote desktops, with manual takeover. It also has a terminal client that draws remote screens using ANSI, Kitty or Sixel graphics, and a DeskHub that shows many desktops at once.",
+  "technologies": ["C++", "xmake", "WebRTC", "libdatachannel", "Slint", "MCP", "H.265/AV1 video", "SRTP"]
+}

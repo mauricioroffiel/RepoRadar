@@ -1,0 +1,12 @@
+{
+  "problem": "It helps developers let an AI model build real user interface pieces (charts, forms, tables) instead of just text. It is for people building chat apps, copilots and agents.",
+  "stack": {
+    "frontend": "Runtimes for React, Vue, Svelte and Angular, plus React component libraries and chat UIs; docs built with Next.js",
+    "backend": "TypeScript monorepo (pnpm workspaces) with a framework-agnostic core and server helpers",
+    "database": "—",
+    "ai": "LLM-agnostic; integrates with LangChain/LangGraph, Mastra and the AG-UI protocol",
+    "deploy": "npm packages (scaffold with npx @openuidev/cli create), with starter templates and examples"
+  },
+  "whatsNew": "It defines OpenUI Lang, a compact streaming-first language for model-generated UI that it says uses up to 67% fewer tokens than JSON. The system prompt is generated from your allowed components, and the UI renders progressively as tokens arrive.",
+  "technologies": ["OpenUI Lang", "TypeScript", "React", "Vue", "Svelte", "Angular", "LangChain", "AG-UI"]
+}
