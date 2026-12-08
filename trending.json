@@ -5,8 +5,8 @@
       "url": "https://github.com/anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "stars": 2108,
-      "gained": 864,
+      "stars": 2236,
+      "gained": 1039,
       "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "creator": {
         "login": "eeeasley",
@@ -19,8 +19,8 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
-      "stars": 135674,
-      "gained": 4625,
+      "stars": 136859,
+      "gained": 6680,
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
       "creator": {
         "login": "necatiozmen",
@@ -29,68 +29,12 @@
       }
     },
     {
-      "name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "stars": 45963,
-      "gained": 2158,
-      "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
-      "creator": {
-        "login": "p-e-w",
-        "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "stars": 81398,
-      "gained": 4425,
-      "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-      "creator": {
-        "login": "mvanhorn",
-        "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 22611,
-      "gained": 4478,
-      "avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
-      "creator": {
-        "login": "zhouxiaoka",
-        "avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars": 159971,
-      "gained": 14537,
-      "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
-      "creator": {
-        "login": "nwparker",
-        "avatar": "https://avatars.githubusercontent.com/u/4138956?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 19114,
-      "gained": 2111,
+      "stars": 20651,
+      "gained": 4419,
       "avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
       "creator": {
         "login": "i-subham23",
@@ -99,16 +43,30 @@
       }
     },
     {
-      "name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 35841,
-      "gained": 8163,
-      "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 163449,
+      "gained": 15894,
+      "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
       "creator": {
-        "login": "elementalsouls",
-        "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
+        "login": "nwparker",
+        "avatar": "https://avatars.githubusercontent.com/u/4138956?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars": 46287,
+      "gained": 2245,
+      "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
+      "creator": {
+        "login": "p-e-w",
+        "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
         "role": "owner"
       }
     },
@@ -117,8 +75,8 @@
       "url": "https://github.com/kunkundi/crossdesk",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
-      "stars": 12043,
-      "gained": 2930,
+      "stars": 12422,
+      "gained": 2738,
       "avatar": "https://avatars.githubusercontent.com/u/29698109?v=4",
       "creator": {
         "login": "kunkundi",
@@ -127,16 +85,58 @@
       }
     },
     {
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 23037,
+      "gained": 3834,
+      "avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
+      "creator": {
+        "login": "zhouxiaoka",
+        "avatar": "https://avatars.githubusercontent.com/u/78066887?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars": 81966,
+      "gained": 3959,
+      "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
+      "creator": {
+        "login": "mvanhorn",
+        "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
+        "role": "owner"
+      }
+    },
+    {
       "name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": 79860,
-      "gained": 4816,
+      "stars": 80390,
+      "gained": 4403,
       "avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
       "creator": {
         "login": "cathrynlavery",
         "avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 4048,
+      "gained": 1296,
+      "avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
+      "creator": {
+        "login": "jesdga95",
+        "avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
         "role": "owner"
       }
     }
@@ -147,8 +147,8 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 35841,
-      "gained": 30565,
+      "stars": 36367,
+      "gained": 31033,
       "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
       "creator": {
         "login": "elementalsouls",
@@ -157,26 +157,12 @@
       }
     },
     {
-      "name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 16713,
-      "gained": 6788,
-      "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
-      "creator": {
-        "login": "backnotprop",
-        "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
-        "role": "owner"
-      }
-    },
-    {
       "name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 16946,
-      "gained": 8026,
+      "stars": 17205,
+      "gained": 8521,
       "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
       "creator": {
         "login": "JLXIA",
@@ -185,12 +171,26 @@
       }
     },
     {
+      "name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 16869,
+      "gained": 7015,
+      "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
+      "creator": {
+        "login": "backnotprop",
+        "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
+        "role": "owner"
+      }
+    },
+    {
       "name": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 205095,
-      "gained": 17641,
+      "stars": 205551,
+      "gained": 17676,
       "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "creator": {
         "login": "rlancemartin",
@@ -203,8 +203,8 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 81398,
-      "gained": 14560,
+      "stars": 81966,
+      "gained": 15187,
       "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
       "creator": {
         "login": "mvanhorn",
@@ -217,8 +217,8 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "stars": 71449,
-      "gained": 13168,
+      "stars": 71779,
+      "gained": 13558,
       "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "creator": {
         "login": "yuh-yang",
@@ -231,8 +231,8 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 45963,
-      "gained": 6332,
+      "stars": 46287,
+      "gained": 6560,
       "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
       "creator": {
         "login": "p-e-w",
@@ -241,26 +241,12 @@
       }
     },
     {
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 91031,
-      "gained": 43200,
-      "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
-      "creator": {
-        "login": "juliusmarminge",
-        "avatar": "https://avatars.githubusercontent.com/u/51714798?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 14712,
-      "gained": 9887,
+      "stars": 15007,
+      "gained": 10248,
       "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
       "creator": {
         "login": "kajisho5",
@@ -269,12 +255,26 @@
       }
     },
     {
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 92460,
+      "gained": 42034,
+      "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+      "creator": {
+        "login": "juliusmarminge",
+        "avatar": "https://avatars.githubusercontent.com/u/51714798?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars": 10043,
-      "gained": 6238,
+      "stars": 10187,
+      "gained": 6495,
       "avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
       "creator": {
         "login": "tradermonty",
@@ -283,32 +283,32 @@
       }
     }
   ],
-  "fetchedAt": "2026-12-06T20:20:09+00:00",
+  "fetchedAt": "2026-12-08T01:48:30+00:00",
   "previous": {
-    "fetchedAt": "2026-12-05T20:19:07+00:00",
+    "fetchedAt": "2026-12-06T20:20:09+00:00",
     "weekly": [
       "stablyai/orca",
-      "obra/superpowers",
+      "elementalsouls/Claude-BugHunter",
       "cathrynlavery/diagram-design",
+      "VoltAgent/awesome-design-md",
       "zhouxiaoka/autoclip",
       "mvanhorn/last30days-skill",
-      "VoltAgent/awesome-design-md",
-      "google-labs-code/stitch-skills",
+      "kunkundi/crossdesk",
       "p-e-w/heretic",
-      "anthropics/formal-math",
-      "yc-software/qm"
+      "thesysdev/openui",
+      "anthropics/formal-math"
     ],
     "monthly": [
       "pingdotgg/t3code",
-      "sherlock-project/sherlock",
-      "milind-soni/OpenMausBot",
+      "elementalsouls/Claude-BugHunter",
       "anthropics/skills",
       "mvanhorn/last30days-skill",
       "HKUDS/CLI-Anything",
       "kajisho5/ffmpeg-skill",
       "google-labs-code/stitch-skills",
       "backnotprop/plannotator",
-      "p-e-w/heretic"
+      "p-e-w/heretic",
+      "tradermonty/claude-trading-skills"
     ]
   }
 }

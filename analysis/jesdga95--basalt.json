@@ -1,0 +1,12 @@
+{
+  "problem": "Runs large language models locally on a single NVIDIA Blackwell GPU (or a few), for people who want fast private inference at home. It keeps the parts that do not fit in GPU memory in system RAM.",
+  "stack": {
+    "frontend": "—",
+    "backend": "C++ engine with CUDA 13 kernels, built with CMake and Ninja; a Python 3.12+ server (Jinja2 chat templates) exposes the API",
+    "database": "—",
+    "ai": "Supports models such as Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Gemma 4 and GLM-5.3-Flash in its own .basalt format; uses speculative decoding drafters (MTP, DFlash 2, DSpark); the server speaks OpenAI and Anthropic APIs",
+    "deploy": "Prebuilt Linux and Windows release archives, build from source, or a Docker image on an NVIDIA CUDA runtime"
+  },
+  "whatsNew": "It is built only for Blackwell GPUs (sm_120 and GB10), so it can use their special features instead of being generic. It also keeps mixture-of-experts weights in system RAM when they do not fit in VRAM, and speeds up generation with built-in draft models.",
+  "technologies": ["C++", "CUDA 13", "CMake", "Python", "Docker", "NVFP4", "Speculative decoding", "OpenAI-compatible API"]
+}
