@@ -1,0 +1,12 @@
+{
+  "problem": "It lets people run powerful open AI models on ordinary Macs and PCs, even when the model is larger than their GPU memory. It is for anyone who wants free, private local inference with their existing coding agents.",
+  "stack": {
+    "frontend": "Desktop app and web site, in a TypeScript workspace",
+    "backend": "Rust inference engine, with a TypeScript CLI run on Bun",
+    "database": "—",
+    "ai": "GGUF models from Hugging Face (including sparse mixture-of-experts models), speculative decoding drafters, and connections to agents such as Pi, OpenCode, Hermes and Codex",
+    "deploy": "Installers for macOS, Windows and Linux (.deb, .rpm, pacman), a CLI install script, and Docker"
+  },
+  "whatsNew": "It spreads a model across GPU memory, system RAM and the SSD. It predicts which experts it will need next and loads them ahead of time. It also tunes its kernels automatically for your own chip when a model is downloaded.",
+  "technologies": ["Rust", "TypeScript", "Bun", "Turborepo", "GGUF", "mixture-of-experts", "speculative decoding", "Docker"]
+}

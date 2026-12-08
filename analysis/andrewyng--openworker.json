@@ -1,0 +1,12 @@
+{
+  "problem": "It gives people an AI coworker that can research, write, review code and use their everyday tools, while letting them control which actions the agent may take. It also offers an SDK for developers who want to build their own agent apps.",
+  "stack": {
+    "frontend": "Desktop app, plus a terminal UI built with Textual",
+    "backend": "Python (FastAPI, Uvicorn); the Harness SDK is TypeScript on npm, with a Rust engine that can be embedded",
+    "database": "—",
+    "ai": "OpenAI, Anthropic Claude and Google Gemini providers, local models through Ollama, aisuite, MCP tool connections",
+    "deploy": "Signed desktop app for macOS and Windows, a Python package, and the @openworkerai/harness-sdk npm package"
+  },
+  "whatsNew": "The agent runs on your own machine and asks for your approval before sensitive actions. It can also run commands inside an NVIDIA OpenShell sandbox and keeps a record of what it did.",
+  "technologies": ["Python", "FastAPI", "Textual", "MCP", "aisuite", "Anthropic API", "Ollama", "OpenShell"]
+}

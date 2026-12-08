@@ -1,0 +1,12 @@
+{
+  "problem": "It runs large language models locally on Apple Silicon Macs as an inference server. It is for developers who want to use local models with tools like Claude Code, and manage them from the menu bar.",
+  "stack": {
+    "frontend": "macOS menu bar app",
+    "backend": "Python server built on MLX and mlx-lm, with an OpenAI-compatible API",
+    "database": "KV cache stored on SSD, plus an in-memory tier",
+    "ai": "MLX, mlx-lm, mlx-embeddings, local LLMs, optional MCP support",
+    "deploy": "macOS .dmg app with auto-update, Homebrew install, and a CLI"
+  },
+  "whatsNew": "It batches requests continuously and keeps the KV cache in two tiers, a fast in-memory one and a cold SSD one. Past context stays reusable even when the conversation changes midway. It can also pin everyday models in memory and swap heavier ones in when needed.",
+  "technologies": ["Python", "MLX", "mlx-lm", "continuous batching", "KV cache", "nanobind", "CMake", "Homebrew"]
+}

@@ -1,0 +1,12 @@
+{
+  "problem": "It is the reference software for running a Bitcoin node. It downloads and fully checks blocks and transactions on the Bitcoin peer-to-peer network, for anyone who wants to take part without trusting a third party.",
+  "stack": {
+    "frontend": "Optional graphical user interface",
+    "backend": "C++ node software that talks to the Bitcoin peer-to-peer network",
+    "database": "—",
+    "ai": "—",
+    "deploy": "Prebuilt binaries from bitcoincore.org, or built from source using the build guides in doc/"
+  },
+  "whatsNew": "It is the original full-validation Bitcoin node, built as a security-critical project. Changes go through heavy peer review and testing, and CI runs on Windows, Linux and macOS.",
+  "technologies": ["C++", "Bitcoin", "peer-to-peer networking", "cryptography", "CTest", "Python functional tests"]
+}
