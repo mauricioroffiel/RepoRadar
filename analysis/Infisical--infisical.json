@@ -1,0 +1,12 @@
+{
+  "problem": "Teams need a safe place to store and manage secrets such as API keys and passwords, plus certificates and access rights. Infisical gives developers and security teams one open-source platform for this, including access for AI agents.",
+  "stack": {
+    "frontend": "—",
+    "backend": "TypeScript on Node.js, with a backend folder built with tsdown and tested with Vitest",
+    "database": "Postgres (listed in the repo topics), with Docker Compose files for development, read replicas and testing",
+    "ai": "—",
+    "deploy": "Docker images (including a FIPS version), Docker Compose, Docker Swarm, CloudFormation, a Kubernetes operator, a CLI and an agent; also offered as Infisical Cloud"
+  },
+  "whatsNew": "It puts secrets, certificates, privileged access and AI agent access into one platform instead of separate tools. It also has Honey Tokens, which are decoy credentials that send an alert when someone tries to use them, and dynamic secrets that are created on demand.",
+  "technologies": ["TypeScript", "Node.js", "Postgres", "Docker", "Kubernetes", "Terraform", "Vitest", "Playwright"]
+}

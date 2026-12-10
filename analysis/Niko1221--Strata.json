@@ -1,0 +1,12 @@
+{
+  "problem": "Large AI models usually need expensive hardware. Strata lets people run big models on their own consumer computer, such as a PC with a modest graphics card or a Mac, to chat, code and work with images locally.",
+  "stack": {
+    "frontend": "A desktop app (in app/desktop) with chat, files and a live preview, plus a terminal app started with `strata launch`",
+    "backend": "C++ inference engine that supports Intel, AMD, Nvidia and Apple hardware",
+    "database": "—",
+    "ai": "Runs open models such as Qwen, Tencent Hy4-Flash and Inkling 2 Mini in GGUF format, using quantized packs (for example Unsloth and ISTA-DASLab); docs mention an MCP server",
+    "deploy": "Desktop installers (Windows .exe, Linux AppImage, Mac .dmg), install scripts for the terminal app, and Docker; the app downloads the engine for your graphics card on first start"
+  },
+  "whatsNew": "It offers model packs sized for specific amounts of graphics memory and RAM, so a model can start on a 6 GiB graphics card or a 16 GiB Mac and run faster with more memory. One engine supports many hardware vendors, and the install is one click.",
+  "technologies": ["C++", "GGUF", "Quantization", "Hugging Face", "MCP", "Docker", "AppImage", "Qwen"]
+}
