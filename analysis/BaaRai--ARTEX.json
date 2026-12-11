@@ -1,0 +1,12 @@
+{
+  "problem": "Penetration testing (checking a system for security holes) takes a lot of manual work. ARTEX lets security testers run an AI-driven, self-hosted system that explores a target and records findings with proof.",
+  "stack": {
+    "frontend": "Next.js web UI (TypeScript), built as a static export and embedded in the Go binary",
+    "backend": "Go (one binary), with a recording MITM proxy, a runner and worker containers, and an MCP component",
+    "database": "PostgreSQL (SQLite support also appears in the dependencies and topics)",
+    "ai": "Model-agnostic: Anthropic or OpenAI-compatible endpoints, local Ollama, and AWS Bedrock; multi-agent planner and workers",
+    "deploy": "Docker Compose (Postgres, panel, runner, per-task worker and egress-proxy images), prebuilt images on GitHub Container Registry, and release binaries"
+  },
+  "whatsNew": "A planner splits a goal into tasks, and workers run real security tools. Results go into two linked graphs: one for what is known about the target, one for what was tried. Each finding is tied to the captured HTTP request and response that prove it, and actions pass through scope rules, approvals and budgets.",
+  "technologies": ["Go", "Next.js", "PostgreSQL", "Docker", "MCP", "mitmproxy", "Ollama", "AWS Bedrock"]
+}

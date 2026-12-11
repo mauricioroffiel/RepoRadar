@@ -5,8 +5,8 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22116,
-      "gained": 6157,
+      "stars": 22517,
+      "gained": 5893,
       "avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
       "creator": {
         "login": "i-subham23",
@@ -15,26 +15,12 @@
       }
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "stars": 138216,
-      "gained": 7360,
-      "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
-      "creator": {
-        "login": "necatiozmen",
-        "avatar": "https://avatars.githubusercontent.com/u/18739364?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 14979,
-      "gained": 4609,
+      "stars": 16775,
+      "gained": 6347,
       "avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
       "creator": {
         "login": "anerli",
@@ -47,8 +33,8 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 5166,
-      "gained": 2308,
+      "stars": 5762,
+      "gained": 2859,
       "avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
       "creator": {
         "login": "jesdga95",
@@ -61,8 +47,8 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 22597,
-      "gained": 2660,
+      "stars": 22957,
+      "gained": 2909,
       "avatar": "https://avatars.githubusercontent.com/u/3710007?v=4",
       "creator": {
         "login": "andrewyng",
@@ -71,12 +57,26 @@
       }
     },
     {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars": 138819,
+      "gained": 6790,
+      "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
+      "creator": {
+        "login": "necatiozmen",
+        "avatar": "https://avatars.githubusercontent.com/u/18739364?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 58960,
-      "gained": 8593,
+      "stars": 60010,
+      "gained": 9398,
       "avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
       "creator": {
         "login": "Niko1221",
@@ -85,12 +85,26 @@
       }
     },
     {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92331,
+      "gained": 1566,
+      "avatar": "https://avatars.githubusercontent.com/u/528860?v=4",
+      "creator": {
+        "login": "laanwj",
+        "avatar": "https://avatars.githubusercontent.com/u/126646?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 169811,
-      "gained": 17969,
+      "stars": 173637,
+      "gained": 18651,
       "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
       "creator": {
         "login": "nwparker",
@@ -103,8 +117,8 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars": 25292,
-      "gained": 1097,
+      "stars": 25404,
+      "gained": 1179,
       "avatar": "https://avatars.githubusercontent.com/u/64250138?v=4",
       "creator": {
         "login": "jundot",
@@ -113,26 +127,12 @@
       }
     },
     {
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "stars": 92278,
-      "gained": 1541,
-      "avatar": "https://avatars.githubusercontent.com/u/528860?v=4",
-      "creator": {
-        "login": "laanwj",
-        "avatar": "https://avatars.githubusercontent.com/u/126646?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33535,
-      "gained": 2562,
+      "stars": 33688,
+      "gained": 2610,
       "avatar": "https://avatars.githubusercontent.com/u/107880645?v=4",
       "creator": {
         "login": "varonix0",
@@ -143,12 +143,26 @@
   ],
   "monthly": [
     {
+      "name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 36995,
+      "gained": 34521,
+      "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
+      "creator": {
+        "login": "BaaRai",
+        "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
+        "role": "owner"
+      }
+    },
+    {
       "name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37070,
-      "gained": 31784,
+      "stars": 37420,
+      "gained": 32111,
       "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
       "creator": {
         "login": "elementalsouls",
@@ -161,8 +175,8 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17584,
-      "gained": 8912,
+      "stars": 17760,
+      "gained": 9074,
       "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
       "creator": {
         "login": "JLXIA",
@@ -175,8 +189,8 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 17067,
-      "gained": 7184,
+      "stars": 17166,
+      "gained": 7241,
       "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
       "creator": {
         "login": "backnotprop",
@@ -189,8 +203,8 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 82874,
-      "gained": 15941,
+      "stars": 83296,
+      "gained": 16266,
       "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
       "creator": {
         "login": "mvanhorn",
@@ -199,26 +213,12 @@
       }
     },
     {
-      "name": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-      "language": "Python",
-      "stars": 72248,
-      "gained": 13954,
-      "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-      "creator": {
-        "login": "yuh-yang",
-        "avatar": "https://avatars.githubusercontent.com/u/43330997?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46576,
-      "gained": 6628,
+      "stars": 46710,
+      "gained": 6655,
       "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
       "creator": {
         "login": "p-e-w",
@@ -227,12 +227,40 @@
       }
     },
     {
+      "name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "stars": 28048,
+      "gained": 13554,
+      "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
+      "creator": {
+        "login": "lemomo-ai",
+        "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
+        "role": "owner"
+      }
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "language": "Python",
+      "stars": 72581,
+      "gained": 14158,
+      "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
+      "creator": {
+        "login": "yuh-yang",
+        "avatar": "https://avatars.githubusercontent.com/u/43330997?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15524,
-      "gained": 10563,
+      "stars": 15815,
+      "gained": 10809,
       "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
       "creator": {
         "login": "kajisho5",
@@ -241,73 +269,45 @@
       }
     },
     {
-      "name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars": 206416,
-      "gained": 16651,
-      "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
-      "creator": {
-        "login": "rlancemartin",
-        "avatar": "https://avatars.githubusercontent.com/u/122662504?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 94812,
-      "gained": 41588,
+      "stars": 96141,
+      "gained": 41066,
       "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
       "creator": {
         "login": "juliusmarminge",
         "avatar": "https://avatars.githubusercontent.com/u/51714798?v=4",
         "role": "topContributor"
       }
-    },
-    {
-      "name": "tradermonty/claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "stars": 10425,
-      "gained": 6700,
-      "avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
-      "creator": {
-        "login": "tradermonty",
-        "avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
-        "role": "owner"
-      }
     }
   ],
-  "fetchedAt": "2026-12-10T02:51:55+00:00",
+  "fetchedAt": "2026-12-11T05:45:07+00:00",
   "previous": {
-    "fetchedAt": "2026-12-08T23:27:44+00:00",
+    "fetchedAt": "2026-12-10T02:51:55+00:00",
     "weekly": [
       "stablyai/orca",
+      "Niko1221/Strata",
       "VoltAgent/awesome-design-md",
-      "mvanhorn/last30days-skill",
-      "p-e-w/heretic",
-      "andrewyng/openworker",
+      "thesysdev/openui",
       "magnitudedev/magnitude",
+      "andrewyng/openworker",
+      "Infisical/infisical",
       "jesdga95/basalt",
       "bitcoin/bitcoin",
-      "anthropics/formal-math",
       "jundot/omlx"
     ],
     "monthly": [
       "pingdotgg/t3code",
       "elementalsouls/Claude-BugHunter",
-      "meta/astryx",
       "anthropics/skills",
       "mvanhorn/last30days-skill",
       "HKUDS/CLI-Anything",
       "kajisho5/ffmpeg-skill",
       "google-labs-code/stitch-skills",
       "backnotprop/plannotator",
+      "tradermonty/claude-trading-skills",
       "p-e-w/heretic"
     ]
   }

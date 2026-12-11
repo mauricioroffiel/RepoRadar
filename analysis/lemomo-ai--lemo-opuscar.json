@@ -1,0 +1,12 @@
+{
+  "problem": "Making a short film usually needs video tools or video-generation models. This repo gives Claude Code users 99 ready-made film styles so an AI agent can make a styled film from a one-sentence request.",
+  "stack": {
+    "frontend": "—",
+    "backend": "JavaScript (Node 20 or newer) with Playwright and three.js for rendering, plus Python audio tools (numpy, scipy, soundfile, pillow) and ffmpeg",
+    "database": "—",
+    "ai": "Claude Code skill and plugin for Claude models (Fable, Opus, Sonnet); text-to-speech for narration; no video model",
+    "deploy": "Claude Code plugin marketplace install, or clone the repo; a gallery website runs on GitHub Pages"
+  },
+  "whatsNew": "Films are made entirely in code, with no video model. Each style is a prompt plus a demo film built on a shared toolkit for rendering, audio and subtitles. Users can also create and keep their own styles.",
+  "technologies": ["Claude Code", "JavaScript", "Three.js", "Playwright", "WebGL", "ffmpeg", "Python", "Text-to-speech"]
+}
