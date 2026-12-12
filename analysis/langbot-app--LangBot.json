@@ -1,0 +1,12 @@
+{
+  "problem": "Teams and communities want AI assistants inside the chat apps they already use, such as Slack, Discord, Telegram, WeChat, QQ and Lark. LangBot connects these apps to AI models so bots can answer questions and handle routine work.",
+  "stack": {
+    "frontend": "Web admin UI built with Vite (Node 22) and served at port 5300; a Tauri desktop app (Vite, TypeScript) is also included",
+    "backend": "Python 3.11+ with Quart (async web framework), SQLAlchemy, Alembic and adapters for many chat platforms; nsjail sandbox and audio-only ffmpeg are built into the image",
+    "database": "SQLite or PostgreSQL via SQLAlchemy; Chroma and Qdrant vector stores for knowledge bases",
+    "ai": "Connects to OpenAI, Anthropic, Ollama, DashScope, DeepSeek and others; works with Dify, n8n, Langflow and Coze agents; LangChain text splitters for RAG; MCP support; a plugin system (langbot-plugin)",
+    "deploy": "One-line install script with the lbctl CLI, Docker or Docker Compose, Kubernetes, PyPI package, desktop app, or hosted LangBot Cloud"
+  },
+  "whatsNew": "One platform links many chat apps to many AI backends, with a visual workflow canvas, knowledge-base RAG and a plugin marketplace. Code that runs inside it is isolated by an nsjail sandbox that needs no host Docker socket.",
+  "technologies": ["Python", "Quart", "SQLAlchemy", "Chroma", "Qdrant", "MCP", "Docker", "Tauri"]
+}

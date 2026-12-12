@@ -1,0 +1,12 @@
+{
+  "problem": "Red teams (security testers who simulate attackers) need a lot of manual work to scan, exploit and report on targets. Decepticon is an AI agent that does this penetration-testing work on its own.",
+  "stack": {
+    "frontend": "Terminal CLI client (workspaces under clients/); a self-hosted web workspace with terminal, browser, Ghidra and BloodHound is coming",
+    "backend": "Python 3.13+ monorepo (core, framework and sdk packages) run as Docker Compose services; the README says it is being ported to Rust",
+    "database": "PostgreSQL, Neo4j graph database (optional extra)",
+    "ai": "LangChain and LangGraph agents, LiteLLM proxy to route between model providers, MCP server so Claude Code or Codex can use it, Skillogy skills service",
+    "deploy": "Docker Compose stack started by an installer script and the decepticon launcher CLI; Sliver/Havoc C2 and Ghidra containers start on demand"
+  },
+  "whatsNew": "It runs a whole red-team workflow with multiple AI agents inside sandbox containers, using real attack tools like C2 servers, BloodHound and Ghidra, instead of just running nmap and writing a report. It also exposes itself over MCP so other coding agents can drive it.",
+  "technologies": ["Python", "LangGraph", "LangChain", "LiteLLM", "Docker Compose", "PostgreSQL", "Neo4j", "MCP"]
+}
