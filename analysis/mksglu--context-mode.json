@@ -1,0 +1,12 @@
+{
+  "problem": "Coding agents like Claude Code fill up their context window with long outputs from reading files, running commands and fetching pages. This plugin helps developers who use such agents keep that output out of the window so sessions last longer.",
+  "stack": {
+    "frontend": "—",
+    "backend": "JavaScript (Node.js, ES modules) with TypeScript type checking, an MCP server built with the Model Context Protocol SDK, and zod for validation",
+    "database": "SQLite with FTS5 full-text search, stored locally in ~/.context-mode (one context.db per project)",
+    "ai": "Works with 11 coding agents (Claude Code, Codex, Gemini CLI, Qwen Code, Copilot CLI, OpenCode, Pi, OMP, Kiro, VS Code, ZCode) through MCP tools and hooks; it does not use a model itself",
+    "deploy": "Plugin/extension installed per agent (Claude Code plugin, Codex plugin, Gemini extension, and others), published as an npm package; runs locally"
+  },
+  "whatsNew": "Instead of putting raw tool output into the agent's context, it runs the work in a local sandbox, saves the full output in a SQLite search index, and returns only the part the agent asks for. In 'Code Mode' the agent writes a short script and only what the script prints reaches the context.",
+  "technologies": ["JavaScript", "Node.js", "TypeScript", "MCP", "SQLite FTS5", "esbuild", "Claude Code hooks", "zod"]
+}

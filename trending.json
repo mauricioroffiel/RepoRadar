@@ -5,8 +5,8 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 17744,
-      "gained": 7587,
+      "stars": 18481,
+      "gained": 8325,
       "avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
       "creator": {
         "login": "anerli",
@@ -19,8 +19,8 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 6187,
-      "gained": 3232,
+      "stars": 6497,
+      "gained": 3362,
       "avatar": "https://avatars.githubusercontent.com/u/778141?v=4",
       "creator": {
         "login": "jesdga95",
@@ -29,12 +29,40 @@
       }
     },
     {
+      "name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 11312,
+      "gained": 3784,
+      "avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
+      "creator": {
+        "login": "PurpleCHOIms",
+        "avatar": "https://avatars.githubusercontent.com/u/31537001?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 24017,
+      "gained": 4248,
+      "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
+      "creator": {
+        "login": "RockChinQ",
+        "avatar": "https://avatars.githubusercontent.com/u/45992437?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 22847,
-      "gained": 5928,
+      "stars": 23176,
+      "gained": 5302,
       "avatar": "https://avatars.githubusercontent.com/u/155424887?v=4",
       "creator": {
         "login": "i-subham23",
@@ -47,8 +75,8 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 60862,
-      "gained": 9831,
+      "stars": 61719,
+      "gained": 9798,
       "avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
       "creator": {
         "login": "Niko1221",
@@ -61,8 +89,8 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars": 23233,
-      "gained": 2919,
+      "stars": 23354,
+      "gained": 2656,
       "avatar": "https://avatars.githubusercontent.com/u/3710007?v=4",
       "creator": {
         "login": "andrewyng",
@@ -71,54 +99,12 @@
       }
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "stars": 139289,
-      "gained": 6685,
-      "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
-      "creator": {
-        "login": "necatiozmen",
-        "avatar": "https://avatars.githubusercontent.com/u/18739364?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 11087,
-      "gained": 3748,
-      "avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
-      "creator": {
-        "login": "PurpleCHOIms",
-        "avatar": "https://avatars.githubusercontent.com/u/31537001?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "stars": 25506,
-      "gained": 1236,
-      "avatar": "https://avatars.githubusercontent.com/u/64250138?v=4",
-      "creator": {
-        "login": "jundot",
-        "avatar": "https://avatars.githubusercontent.com/u/64250138?v=4",
-        "role": "owner"
-      }
-    },
-    {
       "name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars": 33793,
-      "gained": 2684,
+      "stars": 33907,
+      "gained": 2254,
       "avatar": "https://avatars.githubusercontent.com/u/107880645?v=4",
       "creator": {
         "login": "varonix0",
@@ -127,17 +113,31 @@
       }
     },
     {
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 23241,
-      "gained": 3346,
-      "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 178033,
+      "gained": 19818,
+      "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
       "creator": {
-        "login": "RockChinQ",
-        "avatar": "https://avatars.githubusercontent.com/u/45992437?v=4",
+        "login": "nwparker",
+        "avatar": "https://avatars.githubusercontent.com/u/4138956?v=4",
         "role": "topContributor"
+      }
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 38029,
+      "gained": 2655,
+      "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
+      "creator": {
+        "login": "mksglu",
+        "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
+        "role": "owner"
       }
     }
   ],
@@ -147,8 +147,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 38287,
-      "gained": 35721,
+      "stars": 39399,
+      "gained": 36633,
       "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
       "creator": {
         "login": "BaaRai",
@@ -161,8 +161,8 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37666,
-      "gained": 32361,
+      "stars": 37914,
+      "gained": 32560,
       "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
       "creator": {
         "login": "elementalsouls",
@@ -175,8 +175,8 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17860,
-      "gained": 9195,
+      "stars": 17929,
+      "gained": 9275,
       "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
       "creator": {
         "login": "JLXIA",
@@ -185,26 +185,12 @@
       }
     },
     {
-      "name": "backnotprop/plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars": 17216,
-      "gained": 7258,
-      "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
-      "creator": {
-        "login": "backnotprop",
-        "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
-        "role": "owner"
-      }
-    },
-    {
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83618,
-      "gained": 16529,
+      "stars": 83904,
+      "gained": 16702,
       "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
       "creator": {
         "login": "mvanhorn",
@@ -213,12 +199,26 @@
       }
     },
     {
+      "name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars": 17281,
+      "gained": 7196,
+      "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
+      "creator": {
+        "login": "backnotprop",
+        "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
+        "role": "owner"
+      }
+    },
+    {
       "name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46832,
-      "gained": 6681,
+      "stars": 46929,
+      "gained": 6722,
       "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
       "creator": {
         "login": "p-e-w",
@@ -231,8 +231,8 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "stars": 72797,
-      "gained": 14377,
+      "stars": 73001,
+      "gained": 14533,
       "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "creator": {
         "login": "yuh-yang",
@@ -241,26 +241,12 @@
       }
     },
     {
-      "name": "lemomo-ai/lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "language": "JavaScript",
-      "stars": 28564,
-      "gained": 13685,
-      "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
-      "creator": {
-        "login": "lemomo-ai",
-        "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
-        "role": "owner"
-      }
-    },
-    {
       "name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 16041,
-      "gained": 10912,
+      "stars": 16255,
+      "gained": 11021,
       "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
       "creator": {
         "login": "kajisho5",
@@ -269,12 +255,26 @@
       }
     },
     {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 207487,
+      "gained": 14417,
+      "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
+      "creator": {
+        "login": "rlancemartin",
+        "avatar": "https://avatars.githubusercontent.com/u/122662504?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 97291,
-      "gained": 40904,
+      "stars": 98312,
+      "gained": 40661,
       "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
       "creator": {
         "login": "juliusmarminge",
@@ -283,19 +283,19 @@
       }
     }
   ],
-  "fetchedAt": "2026-12-12T05:44:34+00:00",
+  "fetchedAt": "2026-12-13T04:17:05+00:00",
   "previous": {
-    "fetchedAt": "2026-12-11T05:45:07+00:00",
+    "fetchedAt": "2026-12-12T05:44:34+00:00",
     "weekly": [
-      "stablyai/orca",
       "Niko1221/Strata",
-      "VoltAgent/awesome-design-md",
       "magnitudedev/magnitude",
+      "VoltAgent/awesome-design-md",
       "thesysdev/openui",
-      "andrewyng/openworker",
+      "BitterSecurity/Decepticon",
+      "langbot-app/LangBot",
       "jesdga95/basalt",
+      "andrewyng/openworker",
       "Infisical/infisical",
-      "bitcoin/bitcoin",
       "jundot/omlx"
     ],
     "monthly": [
