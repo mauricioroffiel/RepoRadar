@@ -1,0 +1,12 @@
+{
+  "problem": "People who want to follow world events must check many separate news, market and risk sources. This project combines them into one live dashboard, REST API and MCP server covering geopolitics, conflicts, shipping chokepoints, markets and country risk.",
+  "stack": {
+    "frontend": "TypeScript web app built with Vite, with a 3D globe (globe.gl) and a flat WebGL map (deck.gl); also a Tauri 2 desktop app and a terminal dashboard",
+    "backend": "Node.js (TypeScript and JavaScript) API handlers, served with nginx and supervisord in Docker, plus an AIS relay service",
+    "database": "Redis (Upstash-style REST interface), also Convex mentioned in API code",
+    "ai": "AI-synthesized news briefs, optional local models via Ollama, and an MCP server for AI agents",
+    "deploy": "Docker and Docker Compose self-hosting, Vercel-style web deployment, Tauri desktop binaries, npm/Homebrew CLI, and SDKs for Python, npm, Ruby, Go and Rust"
+  },
+  "whatsNew": "It puts many live data streams (news, military, economic, disaster, markets) into one place and correlates them, scoring country risk with a Country Instability Index. The same data is available through a web app, desktop app, terminal, SDKs and an MCP server, and it can run fully locally with Ollama and no API keys.",
+  "technologies": ["TypeScript", "Vite", "deck.gl", "globe.gl", "Tauri", "Redis", "Docker", "MCP"]
+}

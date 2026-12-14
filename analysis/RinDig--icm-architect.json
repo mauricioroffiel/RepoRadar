@@ -1,0 +1,12 @@
+{
+  "problem": "People building AI agent workflows often need complicated orchestration code to manage steps and context. This skill helps them turn a process or an existing messy folder into a simple, readable folder-based workspace that an agent can follow.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Optional standard-library Python 3 helper scripts, plus markdown files (SKILL.md, references, templates)",
+    "database": "— (state is kept in plain markdown files and folders)",
+    "ai": "Works with any agent that reads the open Agent Skills format (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot) and any model",
+    "deploy": "Copy the icm-architect folder into an agent's skills directory, or zip it and upload it in the Claude apps"
+  },
+  "whatsNew": "Instead of orchestration code or multi-agent frameworks, it uses folder structure as the architecture: numbered folders set the order, hierarchy limits context, and markdown files hold state. Every step ends in a check, and the result is validated with a walk test where an agent with no memory must orient itself from the files alone.",
+  "technologies": ["Interpretable Context Methodology (ICM)", "Agent Skills format", "Markdown", "Python 3", "AGENTS.md", "Claude Code", "Codex", "Gemini CLI"]
+}
