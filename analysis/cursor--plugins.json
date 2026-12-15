@@ -1,0 +1,12 @@
+{
+  "problem": "Developers using Cursor need a standard way to add reusable workflows and tools to their AI agent. This repo defines the plugin format and ships official plugins.",
+  "stack": {
+    "frontend": "—",
+    "backend": "TypeScript; each plugin is a folder with a .cursor-plugin/plugin.json manifest",
+    "database": "—",
+    "ai": "Cursor agent plugins made of skills, subagents, rules and hooks; also a Cursor SDK plugin",
+    "deploy": "Plugin marketplaces (Cursor and Claude marketplace.json files) installed into Cursor"
+  },
+  "whatsNew": "Each plugin is a standalone folder bundling skills, agents, rules and hooks, so one manifest can add whole workflows like parallel cloud-agent orchestration, PR review canvases and asking a stronger model for advice.",
+  "technologies": ["Cursor", "TypeScript", "Agent skills", "Subagents", "Hooks", "Rules", "Marketplace manifests", "Cursor SDK"]
+}

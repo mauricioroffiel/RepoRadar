@@ -1,0 +1,12 @@
+{
+  "problem": "Running AI on your own computer usually needs a terminal, Docker and config files. This app puts chat, image and video generation and a coding agent in one desktop app for non-experts.",
+  "stack": {
+    "frontend": "React 19 with TypeScript, Vite, framer-motion, react-three-fiber, react-markdown, KaTeX",
+    "backend": "Tauri desktop shell with a Node/TypeScript dev server (routes for Ollama, ComfyUI, Whisper, web search)",
+    "database": "Supabase client is listed; local storage is not clearly stated",
+    "ai": "Local LLMs via Ollama, image and video generation via ComfyUI, Whisper for speech, Pipecat for voice, MediaPipe vision; optional hosted LU Cloud",
+    "deploy": "Desktop installers (Windows exe/msi, Linux AppImage/deb/rpm, macOS dmg) and an Android APK"
+  },
+  "whatsNew": "It combines chat, a coding agent that shows the diff first, and image and video generation in one app. It needs no Docker or terminal, and everything runs locally.",
+  "technologies": ["TypeScript", "React", "Tauri", "Vite", "Ollama", "ComfyUI", "Whisper", "Playwright"]
+}

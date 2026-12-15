@@ -1,0 +1,12 @@
+{
+  "problem": "AI coding agents struggle to do reliable 3D work in Blender. This repo gives them ready-made skills and headless tools so they can build, animate, render and check assets.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python scripts run through Blender (bpy) in the background, plus a Node.js installer CLI",
+    "database": "—",
+    "ai": "Agent Skills for Claude Code, Codex, Gemini CLI, Copilot, OpenCode and Cursor; optional Blender MCP bridge for live scenes",
+    "deploy": "npm package (npx @el4cteo/blender-skills), Claude Code and Codex plugin marketplaces, or install scripts"
+  },
+  "whatsNew": "It packages 32 specialist Blender skills with 45 headless tools that give the agent measurable evidence, such as renders, checks and re-import tests after export. Agents work on a copy of the scene and can enforce checks with --require-pass.",
+  "technologies": ["Blender", "Python (bpy)", "Node.js", "Agent Skills", "MCP", "Claude Code", "Codex", "npm"]
+}
