@@ -1,0 +1,12 @@
+{
+  "problem": "It lets teams run coding agents (CodeBuddy, Codex, Claude Code) through repeatable, self-hosted workflows with scripts and human approval steps. It is for software teams that want AI-driven delivery without losing control.",
+  "stack": {
+    "frontend": "A web chatbot UI built with Node.js tooling (Vite) and tested with Playwright",
+    "backend": "Go with the Gin web framework and GORM; helper programs such as a runner and MCP servers",
+    "database": "SQLite or MySQL",
+    "ai": "Orchestrates coding agents (CodeBuddy, Codex, Claude Code) and uses MCP; chat integrations such as Lark and DingTalk",
+    "deploy": "Docker image and Docker Compose, self-hosted"
+  },
+  "whatsNew": "It treats the agents as workers in a workflow engine. Fixed procedures (SOPs), scripts and human approval gates decide when each agent runs, instead of letting one agent run unchecked.",
+  "technologies": ["Go", "Gin", "GORM", "SQLite", "MySQL", "Docker", "MCP", "Vite"]
+}

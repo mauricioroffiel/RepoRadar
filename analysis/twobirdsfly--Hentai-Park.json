@@ -1,0 +1,12 @@
+{
+  "problem": "It is a cross-platform app that gathers adult content (comics, videos, audio, novels, games) from third-party sites into one place. It offers search, reading, playback, subscriptions and offline downloads for adult users.",
+  "stack": {
+    "frontend": "Native clients for Android, Apple, Windows, Linux and a Web client, written mainly in TypeScript, with a Flutter-style pubspec file",
+    "backend": "Rust core crates (domain, network, storage, media, runtime, daemon) shared across platforms through UniFFI bindings",
+    "database": "Local on-device storage (storage crate); details not stated",
+    "ai": "Optional AI chat feature (\"tavern\" with world books) that sends messages to a chosen AI service, and translation of titles and text",
+    "deploy": "Android APK, iOS IPA, Windows installers and ZIP, self-hosted Web; Linux built locally"
+  },
+  "whatsNew": "One shared Rust core is reused by every platform's client, and sites are added as downloadable \"source\" definitions and plugins instead of being hard-coded. It also includes privacy tools such as app lock, incognito mode and cover blur.",
+  "technologies": ["Rust", "UniFFI", "TypeScript", "Android", "Windows", "Web", "Python", "Node.js tooling"]
+}

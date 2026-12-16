@@ -1,0 +1,12 @@
+{
+  "problem": "It is an open-source coding agent that runs in the terminal and as a library, helping developers write and change code with AI. It works in interactive use, in CI pipelines, and from editors.",
+  "stack": {
+    "frontend": "Terminal user interface (TUI) in TypeScript",
+    "backend": "TypeScript on Node.js in a pnpm monorepo of packages (agent runtime, tools, protocol, SDKs, ACP server); QuickJS WebAssembly for running tool scripts",
+    "database": "SQLite for the coordinator's working-state ledger",
+    "ai": "MiniMax models via account or Token Plan, or your own API key using OpenAI, Anthropic or Google Gemini protocols; MCP tools and Agent Client Protocol (ACP)",
+    "deploy": "CLI (mcode) and desktop app, with TypeScript and Python SDKs"
+  },
+  "whatsNew": "It has a long-lived main \"Bunny\" coordinator that keeps a SQLite record of work, compacts history, and runs parallel workspaces and delegated tasks. It also lets the model orchestrate several tools by writing code that runs in a sandboxed WebAssembly engine.",
+  "technologies": ["TypeScript", "Node.js", "pnpm", "SQLite", "QuickJS WebAssembly", "MCP", "Agent Client Protocol", "Python SDK"]
+}

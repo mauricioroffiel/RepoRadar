@@ -1,0 +1,12 @@
+{
+  "problem": "It gives AI coding assistants a ready-made set of reusable \"skills\" (instruction packs) for tasks like writing, cleaning up storage, analysis and getting several AIs to work together. It is for developers who use agents such as Claude Code or Codex.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python scripts (for example cast.py in agent-cast) plus Markdown SKILL.md instruction files",
+    "database": "—",
+    "ai": "Works with agents that follow the Agent Skills standard (Claude Code, Codex, Cursor and 40+ others); agent-cast lets one agent call other AI tools installed on the computer",
+    "deploy": "Installed by copying the skill folders into an agent, via a plugin marketplace file and an install.sh script"
+  },
+  "whatsNew": "Each tool is packaged as a plain structured instruction set that any agent supporting the open Agent Skills standard can load, instead of being tied to one product. agent-cast also lets the AI you are using call other AIs on your machine to plan, review and do work together.",
+  "technologies": ["Agent Skills", "Python", "Claude Code", "Codex", "Multi-agent collaboration", "Markdown", "Claude plugin marketplace"]
+}
