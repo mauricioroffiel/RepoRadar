@@ -1,0 +1,12 @@
+{
+  "problem": "Most people can only use or lightly fine-tune big LLMs and never see how they are built. MiniMind lets students and hobbyists train a tiny 64M-parameter language model from scratch on one personal GPU, in about 2 hours for about 3 yuan.",
+  "stack": {
+    "frontend": "Streamlit chat web demo",
+    "backend": "Python with PyTorch; Flask and FastAPI/Uvicorn serve an OpenAI-compatible API",
+    "database": "—",
+    "ai": "MiniMind models (64M dense and 198M MoE, aligned with the Qwen3 design); Hugging Face transformers, trl and sentencepiece; wandb and swanlab for tracking",
+    "deploy": "Run the training and serving scripts yourself; models can be used with llama.cpp, vllm and ollama; also hosted on ModelScope"
+  },
+  "whatsNew": "The core algorithms (model structure, pretraining, SFT, LoRA, DPO, PPO/GRPO/CISPO, Agentic RL, distillation) are written from scratch in native PyTorch instead of using high-level library wrappers. It is both a working tiny model and a step-by-step tutorial, and it includes tool calling and adaptive thinking.",
+  "technologies": ["PyTorch", "Transformers", "MoE", "LoRA", "DPO", "GRPO", "Streamlit", "FastAPI"]
+}

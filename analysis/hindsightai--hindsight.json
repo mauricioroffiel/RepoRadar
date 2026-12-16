@@ -1,0 +1,12 @@
+{
+  "problem": "Most AI agents only recall past chat history, so they do not get better over time. Hindsight is a memory system for AI agent developers that helps agents learn from experience, not just remember.",
+  "stack": {
+    "frontend": "Next.js control plane (web UI) with Tailwind CSS; Docusaurus for the docs site",
+    "backend": "Python API server (uv workspace), a Rust command-line tool, and a TypeScript package; client libraries for Python, TypeScript, Go and Rust",
+    "database": "Embedded Postgres (pg0) stored in a Docker volume",
+    "ai": "Works with 25+ LLM providers (OpenAI, Anthropic, Gemini, Groq, Ollama and more) through litellm; also offers an MCP server and an LLM wrapper",
+    "deploy": "Docker image, Docker Compose, Helm chart, Python and npm packages, CLI, or the hosted Hindsight Cloud"
+  },
+  "whatsNew": "It aims to make agents learn instead of only retrieving old messages, which it says avoids the weaknesses of plain RAG and knowledge graphs. It organizes memory around retain, recall and reflect operations, plus observations and mental models, and reports state-of-the-art results on the LongMemEval benchmark.",
+  "technologies": ["Python", "Docker", "Next.js", "Postgres", "MCP", "litellm", "Rust", "Helm"]
+}
