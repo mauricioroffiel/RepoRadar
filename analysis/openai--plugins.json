@@ -1,0 +1,12 @@
+{
+  "problem": "It is a curated collection of example plugins for OpenAI's Codex coding agent, so developers can see how to connect Codex to tools like Figma, Notion, GitHub, Slack and Stripe.",
+  "stack": {
+    "frontend": "—",
+    "backend": "JavaScript; each plugin has a .codex-plugin/plugin.json manifest and may add skills, MCP config (.mcp.json), agents, commands and hooks",
+    "database": "—",
+    "ai": "OpenAI Codex plugins, skills and MCP (Model Context Protocol) servers",
+    "deploy": "Distributed through a Codex plugin marketplace defined in .agents/plugins/marketplace.json, with a separate marketplace for API-key users"
+  },
+  "whatsNew": "Each plugin is a folder bundle with a manifest plus optional skills, MCP servers, agents and hooks, so one package extends Codex in several ways. A marketplace JSON file lists the plugins for install.",
+  "technologies": ["Codex", "Plugins", "MCP", "Skills", "Hooks", "JavaScript", "Marketplace manifest"]
+}

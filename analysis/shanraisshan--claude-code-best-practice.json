@@ -1,0 +1,12 @@
+{
+  "problem": "It is a guide and example repo that teaches developers how to use Claude Code well, covering agents, commands, skills, hooks, MCP, memory and settings.",
+  "stack": {
+    "frontend": "— (docs and presentation pages are mostly HTML and Markdown)",
+    "backend": "—",
+    "database": "—",
+    "ai": "Claude Code (subagents, skills, commands, hooks, MCP servers, memory, agent teams); also has Codex config examples",
+    "deploy": "A reference repo you read or copy from; its .claude folder and config files can be copied into your own projects"
+  },
+  "whatsNew": "It works as a hands-on example project: a real .claude setup with agents, commands, skills and a weather-orchestrator workflow, plus tips, reports and tutorials. It also compares workflows across Claude and Codex.",
+  "technologies": ["Claude Code", "Subagents", "Skills", "Slash commands", "Hooks", "MCP", "CLAUDE.md memory", "Agent teams"]
+}
