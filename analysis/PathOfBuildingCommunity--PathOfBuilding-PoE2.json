@@ -1,0 +1,12 @@
+{
+  "problem": "Players of the game Path of Exile 2 need a way to plan characters and estimate their damage and defence. This offline build planner lets them try skills, passive tree choices and items and see the numbers.",
+  "stack": {
+    "frontend": "Desktop UI drawn by a SimpleGraphic runtime (Windows .exe with GLFW and OpenGL ES libraries), with the interface written in Lua",
+    "backend": "Lua, run on LuaJIT/Lua 5.1; a few Python helper scripts for data and manifest updates",
+    "database": "—",
+    "ai": "—",
+    "deploy": "Windows install wizard or portable zip from GitHub Releases, with a built-in updater; Docker is used only for running tests"
+  },
+  "whatsNew": "It works fully offline and recalculates DPS, defence and reservations whenever you change a tree node, item or skill. Supported modifiers show in blue and unsupported ones in red, so you can see which parts of a build are not yet calculated.",
+  "technologies": ["Lua", "LuaJIT", "SimpleGraphic", "busted", "Docker", "Python", "GitHub Actions"]
+}

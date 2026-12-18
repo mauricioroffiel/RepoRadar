@@ -5,8 +5,8 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 18889,
-      "gained": 7756,
+      "stars": 19821,
+      "gained": 8324,
       "avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
       "creator": {
         "login": "PurpleCHOIms",
@@ -19,8 +19,8 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 19188,
-      "gained": 12710,
+      "stars": 19822,
+      "gained": 13305,
       "avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
       "creator": {
         "login": "twobirdsfly",
@@ -33,8 +33,8 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42069,
-      "gained": 6499,
+      "stars": 42435,
+      "gained": 6461,
       "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
       "creator": {
         "login": "mksglu",
@@ -43,54 +43,12 @@
       }
     },
     {
-      "name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "stars": 25548,
-      "gained": 5035,
-      "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
-      "creator": {
-        "login": "RockChinQ",
-        "avatar": "https://avatars.githubusercontent.com/u/45992437?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars": 21639,
-      "gained": 6972,
-      "avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
-      "creator": {
-        "login": "anerli",
-        "avatar": "https://avatars.githubusercontent.com/u/28166244?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars": 95367,
-      "gained": 3507,
-      "avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
-      "creator": {
-        "login": "koala73",
-        "avatar": "https://avatars.githubusercontent.com/u/996596?v=4",
-        "role": "owner"
-      }
-    },
-    {
       "name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11012,
-      "gained": 907,
+      "stars": 11892,
+      "gained": 2209,
       "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
       "creator": {
         "login": "cching-openai",
@@ -99,31 +57,45 @@
       }
     },
     {
-      "name": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "language": "TypeScript",
-      "stars": 3747,
-      "gained": 1071,
-      "avatar": "https://avatars.githubusercontent.com/u/194880281?v=4",
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 25793,
+      "gained": 4378,
+      "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
       "creator": {
-        "login": "hetaoBackend",
-        "avatar": "https://avatars.githubusercontent.com/u/45447813?v=4",
+        "login": "RockChinQ",
+        "avatar": "https://avatars.githubusercontent.com/u/45992437?v=4",
         "role": "topContributor"
       }
     },
     {
-      "name": "KKKKhazix/khazix-skills",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "language": "Python",
-      "stars": 24091,
-      "gained": 1082,
-      "avatar": "https://avatars.githubusercontent.com/u/239590580?v=4",
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 25868,
+      "gained": 11560,
+      "avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
       "creator": {
-        "login": "KKKKhazix",
-        "avatar": "https://avatars.githubusercontent.com/u/239590580?v=4",
+        "login": "Ray-lea",
+        "avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
         "role": "owner"
+      }
+    },
+    {
+      "name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 7722,
+      "gained": 3244,
+      "avatar": "https://avatars.githubusercontent.com/u/79345384?v=4",
+      "creator": {
+        "login": "as-cii",
+        "avatar": "https://avatars.githubusercontent.com/u/482957?v=4",
+        "role": "topContributor"
       }
     },
     {
@@ -131,13 +103,41 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 72235,
-      "gained": 1319,
+      "stars": 73285,
+      "gained": 2256,
       "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
       "creator": {
         "login": "shanraisshan",
         "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
         "role": "owner"
+      }
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "stars": 2331,
+      "gained": 307,
+      "avatar": "https://avatars.githubusercontent.com/u/60926656?v=4",
+      "creator": {
+        "login": "Wires77",
+        "avatar": "https://avatars.githubusercontent.com/u/1209372?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 22181,
+      "gained": 5835,
+      "avatar": "https://avatars.githubusercontent.com/u/199500616?v=4",
+      "creator": {
+        "login": "anerli",
+        "avatar": "https://avatars.githubusercontent.com/u/28166244?v=4",
+        "role": "topContributor"
       }
     }
   ],
@@ -147,8 +147,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 44851,
-      "gained": 39545,
+      "stars": 45921,
+      "gained": 39703,
       "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
       "creator": {
         "login": "BaaRai",
@@ -161,8 +161,8 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 39167,
-      "gained": 32234,
+      "stars": 39410,
+      "gained": 31430,
       "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
       "creator": {
         "login": "elementalsouls",
@@ -171,12 +171,26 @@
       }
     },
     {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11892,
+      "gained": 2840,
+      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "creator": {
+        "login": "cching-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 85323,
-      "gained": 17534,
+      "stars": 85594,
+      "gained": 17109,
       "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
       "creator": {
         "login": "mvanhorn",
@@ -189,8 +203,8 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "stars": 74346,
-      "gained": 15566,
+      "stars": 74573,
+      "gained": 15649,
       "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "creator": {
         "login": "yuh-yang",
@@ -203,8 +217,8 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18332,
-      "gained": 8828,
+      "stars": 18417,
+      "gained": 8556,
       "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
       "creator": {
         "login": "JLXIA",
@@ -217,8 +231,8 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": 103752,
-      "gained": 41063,
+      "stars": 104676,
+      "gained": 40810,
       "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
       "creator": {
         "login": "juliusmarminge",
@@ -227,26 +241,12 @@
       }
     },
     {
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars": 25918,
-      "gained": 9125,
-      "avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
-      "creator": {
-        "login": "poteto",
-        "avatar": "https://avatars.githubusercontent.com/u/1390709?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47490,
-      "gained": 6845,
+      "stars": 47752,
+      "gained": 6440,
       "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
       "creator": {
         "login": "p-e-w",
@@ -255,48 +255,48 @@
       }
     },
     {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 26169,
+      "gained": 9261,
+      "avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+      "creator": {
+        "login": "poteto",
+        "avatar": "https://avatars.githubusercontent.com/u/1390709?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 191510,
-      "gained": 62548,
+      "stars": 194120,
+      "gained": 64558,
       "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
       "creator": {
         "login": "nwparker",
         "avatar": "https://avatars.githubusercontent.com/u/4138956?v=4",
         "role": "topContributor"
       }
-    },
-    {
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 11012,
-      "gained": 1737,
-      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-      "creator": {
-        "login": "cching-openai",
-        "avatar": "https://avatars.githubusercontent.com/u/239646192?v=4",
-        "role": "topContributor"
-      }
     }
   ],
-  "fetchedAt": "2026-12-17T17:52:16+00:00",
+  "fetchedAt": "2026-12-18T17:37:57+00:00",
   "previous": {
-    "fetchedAt": "2026-12-16T20:58:52+00:00",
+    "fetchedAt": "2026-12-17T17:52:16+00:00",
     "weekly": [
       "twobirdsfly/Hentai-Park",
+      "BitterSecurity/Decepticon",
       "magnitudedev/magnitude",
       "mksglu/context-mode",
-      "BitterSecurity/Decepticon",
       "langbot-app/LangBot",
-      "PurpleDoubleD/locally-uncensored",
       "koala73/worldmonitor",
-      "jesdga95/basalt",
+      "shanraisshan/claude-code-best-practice",
+      "KKKKhazix/khazix-skills",
       "MiniMax-AI/minimax-code",
-      "KKKKhazix/khazix-skills"
+      "openai/plugins"
     ],
     "monthly": [
       "stablyai/orca",
@@ -305,10 +305,10 @@
       "elementalsouls/Claude-BugHunter",
       "mvanhorn/last30days-skill",
       "HKUDS/CLI-Anything",
-      "google-labs-code/stitch-skills",
       "cursor/plugins",
+      "google-labs-code/stitch-skills",
       "p-e-w/heretic",
-      "Tencent/LoopForge"
+      "openai/plugins"
     ]
   }
 }

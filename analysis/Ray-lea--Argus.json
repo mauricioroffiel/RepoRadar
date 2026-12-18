@@ -1,0 +1,12 @@
+{
+  "problem": "The built-in Windows Task Manager can feel limited. Argus is a modern task manager and system monitor for Windows users who want to see and manage processes.",
+  "stack": {
+    "frontend": "GPUI (a GPU-accelerated Rust UI framework) for the native desktop interface, with translations in 14 languages",
+    "backend": "Rust (2024 edition) workspace of crates for core, service, app and view logic; Node.js scripts handle build and docs tooling",
+    "database": "—",
+    "ai": "—",
+    "deploy": "Windows desktop app with an installer built by scripts and signed update packages; a project website is built separately"
+  },
+  "whatsNew": "It is a native Rust app drawn with GPUI instead of a web view or the classic Windows UI. It also uses signed updates and ships in many languages.",
+  "technologies": ["Rust", "GPUI", "Windows", "Node.js", "pnpm", "Biome", "Cargo"]
+}

@@ -1,0 +1,12 @@
+{
+  "problem": "Rust developers need a fast way to build user interfaces for desktop apps and the browser. GPUI is the UI framework from the makers of the Zed editor.",
+  "stack": {
+    "frontend": "GPUI itself, a Rust UI framework with flexbox-style layout and styling written as Rust method calls; the project website uses Astro",
+    "backend": "Rust (2024 edition) workspace with separate crates for each platform (macOS, Windows, Linux, iOS, web) and for scheduling, macros and utilities",
+    "database": "—",
+    "ai": "—",
+    "deploy": "Rust crates (version 0.3.0, pre-1.0) for macOS, Windows, Linux and FreeBSD, plus WebAssembly for the browser; iOS support is experimental"
+  },
+  "whatsNew": "It mixes immediate-mode and retained-mode UI styles and draws straight through each platform's graphics API (Metal, DirectX 11, wgpu, WebAssembly) at 120fps. One Rust codebase can run on desktop and the web.",
+  "technologies": ["Rust", "GPUI", "Metal", "DirectX 11", "wgpu", "WebAssembly", "Astro", "Flexbox"]
+}
