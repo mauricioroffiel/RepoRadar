@@ -1,0 +1,12 @@
+{
+  "problem": "It predicts future financial market prices by learning from candlestick (K-line) data, for quant researchers and traders who want a ready-made forecasting model.",
+  "stack": {
+    "frontend": "Simple web UI (webui folder with HTML templates) and a Python GUI example",
+    "backend": "Python with PyTorch; model code in the model folder, plus fine-tuning scripts",
+    "database": "—",
+    "ai": "Kronos decoder-only Transformer models (mini, small, base, large) with a custom tokenizer, loaded from the Hugging Face Hub",
+    "deploy": "Run from source with pip install; pretrained weights downloaded from Hugging Face"
+  },
+  "whatsNew": "Instead of treating prices as plain numbers, it first turns candlestick data (open, high, low, close, volume) into hierarchical discrete tokens, like words. A language-model style Transformer then predicts the next tokens, so it works like a language model for markets.",
+  "technologies": ["Python", "PyTorch", "Transformer", "Hugging Face Hub", "safetensors", "einops", "pandas", "Qlib"]
+}

@@ -1,0 +1,12 @@
+{
+  "problem": "It gives people a personal AI agent that remembers past work, learns new skills from experience, and can be reached from chat apps or a terminal while it runs tasks on a server or cloud machine.",
+  "stack": {
+    "frontend": "A full terminal interface (TUI), a web dashboard, and a desktop app, built with Node.js tooling managed by pnpm",
+    "backend": "Python agent core with a gateway process that connects to Telegram, Discord, Slack, WhatsApp, Signal and the CLI; includes an OpenAI-compatible API server and an ACP adapter",
+    "database": "SQLite with FTS5 full-text search for session history and memory",
+    "ai": "Works with many model providers (Nous Portal, OpenRouter, OpenAI, Anthropic, custom endpoints); uses tool calling, subagents, skills, and Honcho user modeling",
+    "deploy": "Install script (curl/PowerShell), Docker and docker-compose with s6-overlay, Termux APT package, Windows package; can run on a VPS, Modal, Daytona, or Vercel Sandbox"
+  },
+  "whatsNew": "It has a built-in learning loop: the agent writes its own skills after hard tasks, improves them as it uses them, and searches its past chats to build a picture of the user over time. You can also switch models freely and run it on serverless setups that cost almost nothing when idle.",
+  "technologies": ["Python", "SQLite FTS5", "Docker", "s6-overlay", "pnpm", "Node.js", "Honcho", "agentskills.io standard"]
+}
