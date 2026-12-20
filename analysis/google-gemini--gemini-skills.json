@@ -1,0 +1,12 @@
+{
+  "problem": "AI models do not know about new APIs, SDK changes and best practices released after their training. This repo gives coding agents up-to-date skills so they write correct Gemini API code for developers.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Skill folders of instructions and examples, mainly Python, covering the Python and TypeScript Gemini SDKs",
+    "database": "—",
+    "ai": "Gemini API models and features: Interactions API, embeddings and File Search for RAG, Live API, video generation, and Genie 4 world generation",
+    "deploy": "Plugins for Claude Code, Codex and Cursor, or skills copied into an agent's skills directory"
+  },
+  "whatsNew": "It fixes the knowledge gap by giving agents small, focused skill documents instead of retraining the model. The README reports that adding the skill raised correct API code to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro.",
+  "technologies": ["Agent skills", "Gemini API", "Interactions API", "Gemini Live API", "Embeddings", "File Search", "Python", "TypeScript"]
+}

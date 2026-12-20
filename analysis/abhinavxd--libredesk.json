@@ -1,0 +1,12 @@
+{
+  "problem": "A self-hosted customer support desk for teams who want to handle email, live chat and WhatsApp in one place. It is a lightweight, open-source alternative to Intercom, Zendesk and Chatwoot.",
+  "stack": {
+    "frontend": "Vue.js 3 with Shadcn UI, built with pnpm; Cypress for tests",
+    "backend": "Go, using fasthttp and fastglue, with websockets, IMAP/SMTP email handling and OIDC login",
+    "database": "PostgreSQL, with Redis for sessions and caching",
+    "ai": "AI assistant that answers live chat questions from the knowledge base, plus an agent copilot that drafts replies and summarizes chats (tiktoken-go is used for token counting)",
+    "deploy": "Single binary, Docker image with docker-compose (app, Postgres, Redis), or Railway one-click deploy"
+  },
+  "whatsNew": "The whole product, including the web interface, ships as one binary, so setup is simple. It combines email, live chat, WhatsApp, a help center and an AI assistant that can hand a conversation to a human agent.",
+  "technologies": ["Go", "Vue.js 3", "Shadcn UI", "PostgreSQL", "Redis", "Docker", "WebSocket", "OIDC"]
+}

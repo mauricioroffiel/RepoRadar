@@ -1,0 +1,12 @@
+{
+  "problem": "Helps people who use coding agents turn a written brief (a launch, feature demo or explainer) into a finished motion-design film. The agent also hands back the editable source code.",
+  "stack": {
+    "frontend": "—",
+    "backend": "TypeScript project with Python 3.10+ helper tools (numpy, scipy, skia-python, uharfbuzz, opencv) and FFmpeg for rendering",
+    "database": "—",
+    "ai": "Works with coding agents such as Claude Code and Codex through agent skills",
+    "deploy": "Installed as an agent skill (npx skills add), a Claude Code or Codex plugin, or a ZIP/.skill download"
+  },
+  "whatsNew": "Instead of being an app, it is a set of instructions (a skill) that teaches a coding agent how to write the script, animate, cut to music and check the export. The result is a film plus code you can edit, for example changing one word's color and re-rendering a frame.",
+  "technologies": ["Agent skills", "Claude Code plugin", "Codex plugin", "Remotion", "TypeScript", "Python", "FFmpeg", "Skia"]
+}
