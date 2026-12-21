@@ -1,0 +1,12 @@
+{
+  "problem": "AI training and inference jobs need to read and write huge amounts of data very fast across many machines. 3FS is a shared distributed file system built for teams running large AI clusters.",
+  "stack": {
+    "frontend": "— (a small WebUI crate exists, but its framework is not stated)",
+    "backend": "C++ core services (metadata, storage, management) with Rust components such as the chunk engine and client, built with CMake and Cargo; Python bindings and CLI utilities",
+    "database": "FoundationDB-style transactional key-value store for metadata; SSDs hold the data chunks",
+    "ai": "— (it serves AI workloads: training data loading, checkpointing and LLM KVCache storage)",
+    "deploy": "Built from source with CMake/Cargo; Docker images and docker-compose; systemd configs; mounted through FUSE"
+  },
+  "whatsNew": "It uses many SSDs and RDMA networking so that any app can read data from anywhere with no need to care where it is stored, while still keeping strong consistency with CRAQ chain replication. It also offers a user-space ring-based I/O interface (USRBIO), erasure coding, and a KVCache client that stores LLM inference caches directly on storage instead of in DRAM.",
+  "technologies": ["C++", "Rust", "RDMA", "FUSE", "FoundationDB", "CRAQ", "Erasure coding", "Docker"]
+}

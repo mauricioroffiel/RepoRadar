@@ -1,0 +1,12 @@
+{
+  "problem": "AI coding agents often misunderstand what a developer wants or produce sloppy work. This collection of small, reusable skills helps engineers guide agents through real software work.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Markdown skill files plus small Shell and Node.js scripts for validation and linking",
+    "database": "—",
+    "ai": "Works with coding agents such as Claude Code, Codex, GitHub Copilot, Gemini CLI, Cursor and OpenCode; no specific model is required",
+    "deploy": "Installed as a plugin (Claude Code, Codex, Copilot) or copied into a project with the npx skills installer; versioned with Changesets"
+  },
+  "whatsNew": "Instead of one big framework that controls the whole process, it gives small composable skills you can edit, such as a 'grilling' session where the agent asks you detailed questions before building. It works across many different agents.",
+  "technologies": ["Agent skills", "Claude Code plugin", "Markdown", "Shell", "Node.js", "Changesets", "npm", "GitHub Copilot"]
+}
