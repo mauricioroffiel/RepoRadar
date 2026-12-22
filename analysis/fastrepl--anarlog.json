@@ -1,0 +1,12 @@
+{
+  "problem": "Meeting note tools often send a bot into your call and store your data in the cloud. This is a private notepad for people who want AI meeting notes without a bot.",
+  "stack": {
+    "frontend": "Native Rust/GPUI desktop app, plus a web app and a mobile app, written in TypeScript",
+    "backend": "Rust workspace (many crates and an API app), with a TypeScript/Node toolchain using pnpm and Turbo",
+    "database": "Local SQLite for notes; Supabase tooling appears in the dev dependencies",
+    "ai": "Whisper models for on-device transcription, Apple Speech and Soniqo for live transcription, bring-your-own-key model providers, MCP and agent plugins",
+    "deploy": "Desktop installers: Homebrew cask and DMG for macOS, APT repository, AppImage, deb and Arch package for Linux, installer or Microsoft Store for Windows"
+  },
+  "whatsNew": "It listens to your device's audio instead of joining the call as a bot, and it can transcribe on your own machine. Notes stay in a local SQLite database, and you use your own AI keys.",
+  "technologies": ["Rust", "GPUI", "TypeScript", "SQLite", "Whisper", "MCP", "pnpm", "Turbo"]
+}

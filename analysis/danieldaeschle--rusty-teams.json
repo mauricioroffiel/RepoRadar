@@ -1,0 +1,12 @@
+{
+  "problem": "Microsoft Teams' official apps can feel slow and heavy. This is a fast, native Teams chat client for people who use Teams at work on Windows, Linux or macOS.",
+  "stack": {
+    "frontend": "GPUI (a Rust UI framework), with native UI crates for the sidebar, composer, conversation, calls and calendar",
+    "backend": "Rust (workspace of crates) with Tokio, Clap, Serde, and WebSocket support through tokio-tungstenite",
+    "database": "SQLite via rusqlite, used for offline full-text search and local data",
+    "ai": "A local MCP server lets coding agents such as Claude Code, Codex CLI, Copilot CLI, VS Code and Cursor read and write chats, with user review",
+    "deploy": "Desktop app: Windows .exe installer, Linux tar.gz/AppImage/deb/rpm/Flatpak, macOS .app, install script and Homebrew cask"
+  },
+  "whatsNew": "It is a fully native Rust app instead of a web wrapper, and it talks to the same web APIs as the Teams web app. It also has a built-in MCP server so AI agents can use your chats, with permissions you control.",
+  "technologies": ["Rust", "GPUI", "Tokio", "SQLite", "MCP", "WebRTC", "WebView2", "Homebrew"]
+}
