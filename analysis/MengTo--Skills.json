@@ -1,0 +1,20 @@
+{
+  "problem": "Gives designers and builders ready-made instruction files (SKILL.md) that teach AI coding agents how to build fancy web pages, 3D scenes and games. Meant for people using Codex, Claude Code or Cursor.",
+  "stack": {
+    "frontend": "Three.js 3D and web-design techniques shown in HTML demo pages",
+    "backend": "—",
+    "database": "—",
+    "ai": "Agent skills (SKILL.md files) for Codex, Claude Code and Cursor",
+    "deploy": "Copy or link the SKILL.md files into your coding agent; no install needed"
+  },
+  "whatsNew": "Instead of code libraries, it shares reusable skill write-ups taken from real finished pages and games, such as particle dissolve, scroll fisheye and procedural dungeons. You hand the agent a linked skill and the page you want.",
+  "technologies": [
+    "Agent Skills",
+    "SKILL.md",
+    "Three.js",
+    "HTML",
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ]
+}

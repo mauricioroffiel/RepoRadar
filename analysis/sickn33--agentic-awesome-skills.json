@@ -1,0 +1,21 @@
+{
+  "problem": "Offers a huge library of installable skills (SKILL.md files) that give AI coding agents repeatable ways to do tasks like code review or database migration planning. It helps developers find and pick the right skill.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python tooling scripts run through Node.js wrappers",
+    "database": "A local skill catalog stored as data files (data/aas-v1)",
+    "ai": "AAS Core MCP server for Codex, Claude Code, Cursor, Gemini CLI and others",
+    "deploy": "GitHub releases, individual skill install with GitHub CLI, local MCP setup, and a remote read-only MCP service"
+  },
+  "whatsNew": "AAS Core lets the agent search the local catalog, choose skills itself, validate the stack and preview a plan before applying anything. This is more than a plain list of skills.",
+  "technologies": [
+    "Agent Skills",
+    "MCP",
+    "Python",
+    "Node.js",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI"
+  ]
+}

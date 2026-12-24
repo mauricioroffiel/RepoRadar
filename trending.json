@@ -5,8 +5,8 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 11391,
-      "gained": 8028,
+      "stars": 12220,
+      "gained": 9219,
       "avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
       "creator": {
         "login": "Leonxlnx",
@@ -15,54 +15,12 @@
       }
     },
     {
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 12913,
-      "gained": 3920,
-      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-      "creator": {
-        "login": "cching-openai",
-        "avatar": "https://avatars.githubusercontent.com/u/239646192?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 75390,
-      "gained": 5211,
-      "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
-      "creator": {
-        "login": "shanraisshan",
-        "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
-        "role": "owner"
-      }
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 23068,
-      "gained": 7614,
-      "avatar": "https://avatars.githubusercontent.com/u/211282590?v=4",
-      "creator": {
-        "login": "PurpleCHOIms",
-        "avatar": "https://avatars.githubusercontent.com/u/31537001?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
       "name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": 12483,
-      "gained": 1383,
+      "stars": 12677,
+      "gained": 1847,
       "avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
       "creator": {
         "login": "mrin9",
@@ -71,30 +29,44 @@
       }
     },
     {
-      "name": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 3837,
-      "gained": 2253,
-      "avatar": "https://avatars.githubusercontent.com/u/30751516?v=4",
+      "stars": 14049,
+      "gained": 3416,
+      "avatar": "https://avatars.githubusercontent.com/u/142983232?v=4",
       "creator": {
-        "login": "danieldaeschle",
-        "avatar": "https://avatars.githubusercontent.com/u/30751516?v=4",
+        "login": "yujonglee",
+        "avatar": "https://avatars.githubusercontent.com/u/61503739?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 75639,
+      "gained": 4733,
+      "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
+      "creator": {
+        "login": "shanraisshan",
+        "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
         "role": "owner"
       }
     },
     {
-      "name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars": 34378,
-      "gained": 11708,
-      "avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 9703,
+      "gained": 2748,
+      "avatar": "https://avatars.githubusercontent.com/u/92564081?v=4",
       "creator": {
-        "login": "Ray-lea",
-        "avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
+        "login": "kalil0321",
+        "avatar": "https://avatars.githubusercontent.com/u/92564081?v=4",
         "role": "owner"
       }
     },
@@ -103,8 +75,8 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 7867,
-      "gained": 2379,
+      "stars": 8023,
+      "gained": 2498,
       "avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
       "creator": {
         "login": "philschmid",
@@ -113,31 +85,59 @@
       }
     },
     {
-      "name": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars": 24861,
-      "gained": 7768,
-      "avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 13052,
+      "gained": 3459,
+      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
       "creator": {
-        "login": "twobirdsfly",
-        "avatar": "https://avatars.githubusercontent.com/u/96719161?v=4",
+        "login": "cching-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars": 35955,
+      "gained": 11651,
+      "avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
+      "creator": {
+        "login": "Ray-lea",
+        "avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
         "role": "owner"
       }
     },
     {
-      "name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "stars": 13720,
-      "gained": 2823,
-      "avatar": "https://avatars.githubusercontent.com/u/142983232?v=4",
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43359,
+      "gained": 2785,
+      "avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "creator": {
-        "login": "yujonglee",
-        "avatar": "https://avatars.githubusercontent.com/u/61503739?v=4",
+        "login": "warren618",
+        "avatar": "https://avatars.githubusercontent.com/u/127300695?v=4",
         "role": "topContributor"
+      }
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 54879,
+      "gained": 2983,
+      "avatar": "https://avatars.githubusercontent.com/u/184072420?v=4",
+      "creator": {
+        "login": "sickn33",
+        "avatar": "https://avatars.githubusercontent.com/u/184072420?v=4",
+        "role": "owner"
       }
     }
   ],
@@ -147,8 +147,8 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 50625,
-      "gained": 34089,
+      "stars": 51478,
+      "gained": 33801,
       "avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
       "creator": {
         "login": "BaaRai",
@@ -157,40 +157,12 @@
       }
     },
     {
-      "name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 12913,
-      "gained": 4790,
-      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-      "creator": {
-        "login": "cching-openai",
-        "avatar": "https://avatars.githubusercontent.com/u/239646192?v=4",
-        "role": "topContributor"
-      }
-    },
-    {
-      "name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars": 40556,
-      "gained": 23986,
-      "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
-      "creator": {
-        "login": "elementalsouls",
-        "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
-        "role": "owner"
-      }
-    },
-    {
       "name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 49714,
-      "gained": 7277,
+      "stars": 49822,
+      "gained": 7204,
       "avatar": "https://avatars.githubusercontent.com/u/2702526?v=4",
       "creator": {
         "login": "p-e-w",
@@ -199,12 +171,26 @@
       }
     },
     {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 13052,
+      "gained": 4867,
+      "avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+      "creator": {
+        "login": "cching-openai",
+        "avatar": "https://avatars.githubusercontent.com/u/239646192?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 207495,
-      "gained": 72467,
+      "stars": 210424,
+      "gained": 74100,
       "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
       "creator": {
         "login": "nwparker",
@@ -213,12 +199,26 @@
       }
     },
     {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 26898,
+      "gained": 7733,
+      "avatar": "https://avatars.githubusercontent.com/u/189527454?v=4",
+      "creator": {
+        "login": "RockChinQ",
+        "avatar": "https://avatars.githubusercontent.com/u/45992437?v=4",
+        "role": "topContributor"
+      }
+    },
+    {
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 87047,
-      "gained": 14720,
+      "stars": 87321,
+      "gained": 14246,
       "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
       "creator": {
         "login": "mvanhorn",
@@ -231,8 +231,8 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
-      "stars": 144876,
-      "gained": 16063,
+      "stars": 145668,
+      "gained": 16540,
       "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
       "creator": {
         "login": "necatiozmen",
@@ -241,61 +241,61 @@
       }
     },
     {
-      "name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "stars": 109667,
-      "gained": 38900,
-      "avatar": "https://avatars.githubusercontent.com/u/89191727?v=4",
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 8023,
+      "gained": 3336,
+      "avatar": "https://avatars.githubusercontent.com/u/161781182?v=4",
       "creator": {
-        "login": "juliusmarminge",
-        "avatar": "https://avatars.githubusercontent.com/u/51714798?v=4",
+        "login": "philschmid",
+        "avatar": "https://avatars.githubusercontent.com/u/32632186?v=4",
         "role": "topContributor"
       }
     },
     {
-      "name": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "stars": 44123,
-      "gained": 9706,
-      "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 40733,
+      "gained": 22094,
+      "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
       "creator": {
-        "login": "mksglu",
-        "avatar": "https://avatars.githubusercontent.com/u/6067714?v=4",
+        "login": "elementalsouls",
+        "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
         "role": "owner"
       }
     },
     {
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars": 27355,
-      "gained": 8970,
-      "avatar": "https://avatars.githubusercontent.com/u/126759922?v=4",
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 13875,
+      "gained": 5386,
+      "avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
       "creator": {
-        "login": "poteto",
-        "avatar": "https://avatars.githubusercontent.com/u/1390709?v=4",
-        "role": "topContributor"
+        "login": "MengTo",
+        "avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
+        "role": "owner"
       }
     }
   ],
-  "fetchedAt": "2026-12-23T18:55:42+00:00",
+  "fetchedAt": "2026-12-24T18:37:50+00:00",
   "previous": {
-    "fetchedAt": "2026-12-22T19:07:25+00:00",
+    "fetchedAt": "2026-12-23T18:55:42+00:00",
     "weekly": [
       "Ray-lea/Argus",
+      "Leonxlnx/cinetic",
       "twobirdsfly/Hentai-Park",
       "BitterSecurity/Decepticon",
-      "Leonxlnx/cinetic",
       "shanraisshan/claude-code-best-practice",
       "openai/plugins",
-      "danieldaeschle/rusty-teams",
-      "google-gemini/gemini-skills",
       "fastrepl/anarlog",
+      "google-gemini/gemini-skills",
+      "danieldaeschle/rusty-teams",
       "deepseek-ai/3FS"
     ],
     "monthly": [

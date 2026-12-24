@@ -1,0 +1,21 @@
+{
+  "problem": "Turns a website into a typed API client without manual DevTools work. It is for developers who want to call the hidden endpoints a site uses.",
+  "stack": {
+    "frontend": "Terminal UI (CLI with rich and prompt-toolkit); a desktop preview app is mentioned",
+    "backend": "Python 3.11+ with click, aiohttp and httpx2; browser tooling via Node.js MCP servers",
+    "database": "—",
+    "ai": "Claude Agent SDK; works with Claude Code, Codex, Cursor and OpenCode; browser MCP servers (Playwright, Chrome DevTools)",
+    "deploy": "pip / uv tool install (reverse-api-engineer) and an installable agent skill via npx skills"
+  },
+  "whatsNew": "It records the site's network traffic (HAR file) while you or an AI agent browse, then has an AI model write a working client from that traffic. It can output many languages such as Python, TypeScript and Go.",
+  "technologies": [
+    "Python",
+    "Claude Agent SDK",
+    "MCP",
+    "Playwright",
+    "HAR",
+    "Chrome DevTools",
+    "Node.js",
+    "uv"
+  ]
+}

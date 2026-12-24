@@ -1,0 +1,21 @@
+{
+  "problem": "Lets people do finance research, strategy backtesting and trading analysis by typing plain-English requests to an AI agent. It is aimed at traders, quants and finance learners.",
+  "stack": {
+    "frontend": "Web UI built with Vite and Tailwind CSS (TypeScript), plus an Electron desktop app",
+    "backend": "Python 3.11+ with a FastAPI-style API server, an MCP server and a command-line interface",
+    "database": "DuckDB and pandas for data; market data from yfinance, akshare, tushare, ccxt and baostock; Docker volumes for sessions and memory",
+    "ai": "LangChain (langchain-core, langchain-openai), multi-agent swarms, MCP; Ollama supported for local models",
+    "deploy": "pip package (vibe-trading-ai), Docker / docker-compose, and an Electron desktop app"
+  },
+  "whatsNew": "It combines a team of cooperating AI agents ('swarm') with a built-in backtesting engine, so one chat request can go from research idea to tested strategy. It can also be used as an MCP tool by other agents.",
+  "technologies": [
+    "Python",
+    "LangChain",
+    "MCP",
+    "Multi-agent swarm",
+    "DuckDB",
+    "Vite",
+    "Electron",
+    "Docker"
+  ]
+}
