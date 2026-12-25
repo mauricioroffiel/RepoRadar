@@ -1,0 +1,12 @@
+{
+  "problem": "It lets people store, back up and browse their own photos and videos on a server they control. It is an alternative to Google Photos for self-hosters and families.",
+  "stack": {
+    "frontend": "SvelteKit web app and a Flutter mobile app",
+    "backend": "Node.js with NestJS, written in TypeScript",
+    "database": "—",
+    "ai": "Search by objects, faces and CLIP, and facial recognition with clustering (the model details are not stated)",
+    "deploy": "Self-hosted with Docker Compose, plus a mobile app"
+  },
+  "whatsNew": "It acts as a full self-hosted Google Photos replacement. It has automatic mobile backup, smart search by faces, objects and CLIP, and multi-user and partner sharing. It also supports hardware-accelerated transcoding and machine learning.",
+  "technologies": ["TypeScript", "NestJS", "Node.js", "SvelteKit", "Flutter", "Docker", "CLIP", "pnpm"]
+}

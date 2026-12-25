@@ -1,0 +1,12 @@
+{
+  "problem": "It tests whether an AI language model or an app built on one can be tricked into bad behavior, such as leaking data, producing toxic text, hallucinating or following prompt injections. It is meant for security testers and AI developers.",
+  "stack": {
+    "frontend": "garak-report: a small web report viewer built with Vite and TypeScript",
+    "backend": "Python command-line tool built from plugins (generators, probes, detectors, buffs, harnesses, evaluators)",
+    "database": "—",
+    "ai": "Connects to Hugging Face, Ollama, OpenAI, Anthropic, Cohere, Mistral, Replicate, LiteLLM and LangChain models, plus REST and WebSocket endpoints",
+    "deploy": "pip package from PyPI (command-line tool), or install from GitHub source"
+  },
+  "whatsNew": "It works like nmap or Metasploit but for LLMs. It runs more than 190 attack probes, each paired with a detector that checks the reply. It can also rewrite prompts first (encode, paraphrase, translate) and works on bare models or whole apps.",
+  "technologies": ["Python", "Hugging Face Transformers", "LangChain", "LiteLLM", "Ollama", "OpenAI API", "Vite", "TypeScript"]
+}
