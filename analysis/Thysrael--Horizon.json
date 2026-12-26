@@ -1,0 +1,12 @@
+{
+  "problem": "It collects news from many sources and uses AI to filter and summarize it into a daily briefing in English and Chinese. It is for people who want a personal news feed without reading everything.",
+  "stack": {
+    "frontend": "—",
+    "backend": "Python app with scrapers, content extractors, an orchestrator, an MCP server and a CLI, managed with uv",
+    "database": "—",
+    "ai": "LLM-based scoring and summarizing, with several model clients (Azure, LiteLLM, MiniMax, ChatGPT) and an MCP server for AI agents",
+    "deploy": "Docker image (python:3.11-slim) with docker-compose, a CLI called horizon, daily run scripts and GitHub workflows"
+  },
+  "whatsNew": "It combines many sources (Hacker News, GitHub, Google News and others) with an AI scoring step and ready-made profiles such as tech-news and finance-news. It can also be used as an MCP tool or agent skill, and it publishes RSS feeds.",
+  "technologies": ["Python", "LLM", "MCP", "Docker", "uv", "RSS", "Web scraping", "Webhooks"]
+}

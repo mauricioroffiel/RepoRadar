@@ -1,0 +1,12 @@
+{
+  "problem": "It provides parametric 3D human models, starting with a head model, plus perception tools that predict these models from images. It is for researchers and developers building digital humans.",
+  "stack": {
+    "frontend": "Static project website (HTML, CSS, JavaScript) in docs/",
+    "backend": "Python package (gnm) with shape and prediction modules",
+    "database": "—",
+    "ai": "Prediction modules for estimating the model from input; the specific frameworks are not stated",
+    "deploy": "Python package configured with pyproject.toml; docs hosted on GitHub Pages"
+  },
+  "whatsNew": "It aims to be an open ecosystem of parametric human models (head first, with body folders in the docs) together with the perception stacks that fit them. This goes beyond a single 3D morphable model release.",
+  "technologies": ["Python", "3D morphable models", "Parametric models", "Digital humans", "GitHub Pages"]
+}
